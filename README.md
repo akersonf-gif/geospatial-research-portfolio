@@ -115,9 +115,9 @@ Inspired by two University of Utah excavation seasons in Grass Valley, Nevada (J
 
 [View the research poster (PDF)](grass-valley-fieldwork-metadata/Grass_Valley_Fieldwork_Metadata_Research_Poster.pdf)
 
-An independent, AI-assisted pilot combining six archival field-photo records with NOAA station observations. The poster examines activity types, timestamp inconsistencies and location-metadata completeness, without reproducing personal photographs or precise site locations. Review draft.
+An independent, AI-assisted pilot combining six archival field-photo records, 31 anonymized lodging-visit observations across two excavation seasons, and NOAA station observations. The poster examines activity types, timestamp inconsistencies and location-metadata completeness, without reproducing personal photographs or precise site locations. Review draft.
 
-**What this shows:** The archival records document excavation, screening and scaled artifact photography, but timestamp inconsistencies demonstrate why incidental metadata cannot substitute for controlled field records.
+**What this shows:** The archival records document excavation, screening and scaled artifact photography. The lodging-visit totals corroborate the two field seasons, while timestamp discrepancies demonstrate why incidental metadata cannot substitute for controlled field records.
 
 ### 02 | Mojave solar development: satellite change detection
 
