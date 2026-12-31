@@ -1,0 +1,30 @@
+{
+  "title": "Archaeological field survey data from the West Area of Samos Archaeological Project (WASAP), 2021–2024",
+  "dataset_doi": "https://doi.org/10.5281/zenodo.14929961",
+  "article_doi": "https://doi.org/10.5334/joad.156",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "retrieved": "2026-12-30 Pacific",
+  "source_file_sha256": {
+    "walker.csv": "cd898099decd532ac8fc68083df674ac713d6334abd032f3f3ad566858855c6c",
+    "leader.csv": "44abc59862d27985256dbf68993713e8c8cabde6c69cd698ad80ecbcf673ddbc"
+  },
+  "modified_snapshot_sha256": {
+    "walker_qa.csv": "bee2935d560b9381faa1e433b3983089c542b69c43435a47e040a9c28517fcf9",
+    "leader_qa.csv": "9d2b11d31207e388987860b6bbf68f09b41f452bb3a24c8a79913102c6d957d6"
+  },
+  "transformations": "Selected numeric fields only. Original tract identifiers replaced with randomized grouping keys; row order randomized and new record IDs assigned. Recorder code w015 converted to documented_placeholder flag; missing-recorder and original duplicate walkerline indicators derived. Coordinates, exact source IDs, names, notes, times, photos, device IDs and raw files not redistributed.",
+  "creators": [
+    "Michael Loy",
+    "Katerina Argyraki",
+    "Anastasia Christofilopoulou",
+    "Georgia Delli",
+    "Matthew Evans",
+    "Sabine Huy",
+    "Alexandra Katevaini",
+    "Naoíse Mac Sweeney",
+    "Jana Mokrisova",
+    "Enrico Regazzoni",
+    "Anastasia Vassiliou"
+  ]
+}
