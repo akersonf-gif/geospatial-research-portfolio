@@ -1,7 +1,7 @@
 # Geospatial Analysis Portfolio
 ### Fallon Akerson | Archaeology · GIS · Remote Sensing · Python
 
-Eleven public-data research case studies and one clearly separated synthetic training exercise connecting archaeological field experience to practical Earth observation, terrain analysis, heritage conservation and research communication.
+Eleven public-data research case studies, one archival-metadata pilot, and one clearly separated synthetic training exercise connecting archaeological field experience to practical Earth observation, terrain analysis, heritage conservation and research communication.
 
 > **About this portfolio:** Independent, AI-assisted learning demonstrations, executed in Python and grounded in public scientific data. They are not past employer deliverables, peer-reviewed research, or claims that Fallon performed these analyses during employment. No private employer records or precise archaeological site locations are included.
 
@@ -110,6 +110,14 @@ Inspired by two University of Utah excavation seasons in Grass Valley, Nevada (J
 ![Lake Gilbert modeled water-level scenarios](lake-gilbert/outputs/lake_gilbert_maps.jpg)
 
 **What this shows:** The two maps show modeled connected water extent for published shoreline elevation scenarios. A 26 m change corresponds to approximately 194 km² more modeled water surface.
+
+### Grass Valley | Recovering a field season from its digital traces
+
+[View the research poster (PDF)](grass-valley-fieldwork-metadata/Grass_Valley_Fieldwork_Metadata_Research_Poster.pdf)
+
+An independent, AI-assisted pilot combining six archival field-photo records with NOAA station observations. The poster examines activity types, timestamp inconsistencies and location-metadata completeness, without reproducing personal photographs or precise site locations. Review draft.
+
+**What this shows:** The archival records document excavation, screening and scaled artifact photography, but timestamp inconsistencies demonstrate why incidental metadata cannot substitute for controlled field records.
 
 ### 02 | Mojave solar development: satellite change detection
 
