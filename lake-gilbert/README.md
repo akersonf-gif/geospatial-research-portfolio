@@ -6,7 +6,7 @@
 
 **What this shows:** The two maps show modeled connected water extent for published shoreline elevation scenarios. A 26 m change corresponds to approximately 194 km² more modeled water surface.
 
-Grass Valley, Nevada, was once occupied by pluvial Lake Gilbert. Today, the basin floor is a remnant playa surrounded by mountain ranges. This independent, AI-assisted portfolio study connects to Fallon's University of Utah field seasons in Grass Valley (2018–2020), where the research team investigated ancient lakeshore environments and early human adaptation.
+Grass Valley, Nevada, was once occupied by pluvial Lake Gilbert. Today, the basin floor is a remnant playa surrounded by mountain ranges. This independent, AI-assisted portfolio study connects to Fallon's two University of Utah excavation seasons in Grass Valley (June–July 2018 and July 2019), where the research team investigated ancient lakeshore environments and early human adaptation.
 
 **Research question:** What would the former lake's extent and volume look like at two approximate water levels published in the scientific literature, if projected onto present-day terrain?
 
@@ -75,6 +75,9 @@ node test_viewer.js      # optional interaction logic smoke test
 The USGS dynamic service can change over time. The downloader checks the actual original raster's SHA-256; if a later response differs it stops instead of silently substituting a revised elevation surface. Source data are public-domain USGS data; the data, derived plots and analysis are not USGS-endorsed.
 
 ## Scientific references
+
+- Elston, Codding, Young & Zeanah (2025), [A New Open-Air Paleoindian Site in the Central Great Basin of North America](https://doi.org/10.1080/20555563.2025.2553469). Grass Valley excavation research connected to the wider project; Fallon is not an author and exact locus participation is not established.
+- Allgaier, Kuypers & Akerson (2018), [A Preliminary Analysis of a Discrete Biface Manufacture and Lithic Reduction Locus](https://greatbasinanthropologicalassociation.org/wp-content/uploads/2018/10/GBAC_2018_FINAL_PROGRAM.pdf#page=33), conference poster abstract. Fallon is credited as coauthor. The wider program included survey; her own fieldwork was excavation.
 
 - Brugger & Rhode (2020), *Impact of Pleistocene–Holocene climate shifts on vegetation and fire dynamics and its implications for Prearchaic humans in the central Great Basin, USA*, [Journal of Quaternary Science](https://doi.org/10.1002/jqs.3248); [author manuscript](https://edoc.unibas.ch/95070/1/20230626173658_6499b09a7528a.pdf). Study-area section reports ~1,750 m late-glacial and ~1,724 m recessional shorelines.
 - [USGS Bulletin 1175, Geology of the Cortez Quadrangle](https://pubs.usgs.gov/bul/1175/report.pdf), p. 88. Reports the highest recognizable Grass Valley shoreline near 5,730–5,740 feet, approximately 1,746–1,750 m.
