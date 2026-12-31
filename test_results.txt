@@ -1,0 +1,2 @@
+All four real-data notebooks executed successfully (2026-12-31).
+AlUla: 38,860/40,000 common valid pixels; 2,673 pixels flagged at |NIR change| >= 0.08, 2022–2025.
