@@ -3,6 +3,8 @@
 
 ![Reproducible technical benchmark](outputs/neom_workflow_qa.jpg)
 
+**What this shows:** The evaluation compares a simulated fixed score threshold with an idealized review policy. It illustrates how reviewing uncertain records can reduce classification misses, not measured NEOM accuracy.
+
 **Independent learning demonstration • Python • classification evaluation • record schema validation • data stewardship**
 
 ### Why this project

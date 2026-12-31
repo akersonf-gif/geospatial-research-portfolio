@@ -1,7 +1,7 @@
 # Geospatial Analysis Portfolio
 ### Fallon Akerson | Archaeology · GIS · Remote Sensing · Python
 
-Ten independent case studies connecting archaeological field experience to practical Earth observation, terrain analysis, heritage conservation and research communication.
+Eleven independent case studies connecting archaeological field experience to practical Earth observation, terrain analysis, heritage conservation and research communication.
 
 > **About this portfolio:** Independent, AI-assisted learning demonstrations, executed in Python and grounded in public scientific data. They are not past employer deliverables, peer-reviewed research, or claims that Fallon performed these analyses during employment. No private employer records or precise archaeological site locations are included.
 
@@ -13,7 +13,19 @@ A six-year construction chronology of the western coastal segment in Tabuk Provi
 
 ![NEOM four-date annotated timeline](neom-the-line/outputs/neom_timeline.jpg)
 
+**What this shows:** Four satellite dates show the coastal landscape changing from a pre-announcement baseline to visible construction disturbances. They demonstrate observable change, not the completion status of the entire development.
+
 ## Archaeological monitoring and heritage conservation
+
+### NEOM | The Stones Between Two Worlds
+
+[Explore the archaeological evidence atlas](neom-evidence-atlas/README.md) · [Interactive evidence register (download HTML)](neom-evidence-atlas/index.html) · [SQLite database](neom-evidence-atlas/atlas.sqlite)
+
+A visual and relational data study translating the published NEOM terrestrial survey findings into source-linked records. The original schematics and data filters distinguish verified figures from independent comparative evidence and unpublished counts. Demonstrates SQL schema design, data normalization, source provenance and validation.
+
+![NEOM evidence atlas](neom-evidence-atlas/NEOM_Evidence_Atlas.jpg)
+
+**What this shows:** More than 2,000 sites across 5,948 km², with stone feature examples separately labeled by study. No per-type breakdown is supplied by the project abstracts; unknown values remain unknown.
 
 ### Edwards Sanborn | Desert Archives
 
@@ -23,6 +35,8 @@ Inspired by Fallon's 2022 Phase III excavation with Statistical Research, Inc. T
 
 ![Edwards Sanborn archaeology atlas](edwards-sanborn/Desert_Archives_Atlas.jpg)
 
+**What this shows:** The terrain panel shows the broad desert setting; the bars compare land evaluated with land leased and documented sites with sites undergoing recovery. 157 of 253 reported sites received recovery work, not necessarily destruction.
+
 ### NEOM | From Detection to Defensible Records
 
 [Explore the technical QA study](neom-field-validation/README.md)
@@ -30,6 +44,8 @@ Inspired by Fallon's 2022 Phase III excavation with Statistical Research, Inc. T
 Inspired by Fallon's field verification of machine-learning detections, classification of natural versus cultural targets and feedback recorded using Codifi. A reproducible Python evaluation uses explicitly synthetic, non-geographic scores and records to demonstrate classification metrics, review workload and data-quality checks. The published NEOM project-level results are presented separately; synthetic results are not actual model performance.
 
 ![NEOM field-validation workflow](neom-field-validation/outputs/neom_workflow_qa.jpg)
+
+**What this shows:** The evaluation compares a simulated fixed score threshold with an idealized review policy. It illustrates how reviewing uncertain records can reduce classification misses, not measured NEOM accuracy.
 
 ### AlUla Old Town | Beneath the Souq
 
@@ -39,6 +55,8 @@ Inspired by Fallon's 2023 archaeological monitoring of utility trenches along Ol
 
 ![AlUla street archaeology atlas](alula-old-town/outputs/old_town_street_atlas.jpg)
 
+**What this shows:** The public pedestrian-route map and elevation profile place heritage street monitoring in context; the workload bars use hypothetical widths. None of the shown scenarios is a surveyed trench.
+
 ### AlUla Old Town | Time within earth mortar
 
 [Explore the independent case study](alula-mudbrick-chronology/README.md) · [Interactive chronology (download HTML)](alula-mudbrick-chronology/index.html)
@@ -46,6 +64,8 @@ Inspired by Fallon's 2023 archaeological monitoring of utility trenches along Ol
 Using published laboratory radiocarbon data from 11 samples across six building units, this independent Python analysis compares 33 reported calendar intervals and paired charcoal/fiber results, with transparent source QA. No architectural fieldwork or original laboratory analysis is attributed to Fallon.
 
 ![AlUla mortar chronology](alula-mudbrick-chronology/outputs/mortar_chronology.jpg)
+
+**What this shows:** Horizontal bands are separate published calibrated date intervals, not single construction dates. Gaps between bands indicate alternatives in the reported calibration.
 
 ### AlUla Paleolithic | From Stone to Story
 
@@ -55,6 +75,8 @@ A reproducible audit of the 2023 Site 3 HIA publication that Fallon identifies w
 
 ![Survey metrics and diagnostic evidence](alula-lithic-evidence/outputs/lithic_evidence.jpg)
 
+**What this shows:** The counts show the scale of the documented survey, while the typological illustrations explain why diagnostic handaxes and flakes support earlier and later Paleolithic presence. The survey evidence led to a recommendation to avoid development.
+
 ### AlUla Project SECURE | Protecting heritage without losing context
 
 [Explore the full case study](project-secure/README.md) · [Public reporting audit](project-secure/outputs/audit.json)
@@ -63,6 +85,10 @@ Grounded in Fallon's 2024 construction monitoring of protective fencing and in t
 
 ![Project SECURE reporting audit](project-secure/figures/reporting-audit.png)
 
+**What this shows:** The bars show how many of the program's 39 assets are represented by published category totals. Phase 2 has seven assets with unspecified categories; this is a reporting gap, not missing or damaged sites.
+
+[Regional heritage corridor graphic](project-secure/heritage-context/README.md): four contextual public landmarks plus the verified 39-asset phase breakdown; not a roster or map of fenced sites.
+
 ### Chollas Creek | Where the Creek Meets the City
 
 [Explore the case study](chollas-creek/README.md) · [Download native QGIS project](chollas-creek/Chollas_Creek_QGIS_Project.zip)
@@ -70,6 +96,8 @@ Grounded in Fallon's 2024 construction monitoring of protective fencing and in t
 An urban environmental GIS study inspired by Fallon's 2026 construction monitoring experience near Federal Boulevard. Real USGS terrain, legacy NLCD imperviousness data, and public drainage geometry underpin three proximity zones and terrain transects. About 63% of the nearest zone is estimated to be impervious in the 2021 legacy product; differences from 2001 are small. Includes 11 validated editable layers and an A3 analytical atlas. Not a hydraulic model, project boundary or restoration outcome assessment.
 
 ![Chollas Creek analytical atlas](chollas-creek/Chollas_Creek_Atlas.png)
+
+**What this shows:** The map compares land surface sealing in distance bands from the drainage axis. The nearest band is about 63% impervious, showing existing urban pressure rather than a measured restoration effect.
 
 ## Regional landscape and terrain studies
 
@@ -81,6 +109,8 @@ Inspired by three University of Utah field seasons in Grass Valley, Nevada. A re
 
 ![Lake Gilbert modeled water-level scenarios](lake-gilbert/outputs/lake_gilbert_maps.jpg)
 
+**What this shows:** The two maps show modeled connected water extent for published shoreline elevation scenarios. A 26 m change corresponds to approximately 194 km² more modeled water surface.
+
 ### 02 | Mojave solar development: satellite change detection
 
 [Open the notebook](04_mojave_sentinel2_change.ipynb) · [Data provenance](mojave_sentinel2_metadata.json)
@@ -90,6 +120,8 @@ Public Copernicus Sentinel-2 imagery of the Sanborn solar development near Mojav
 **Result:** 98.5% paired pixel validity; 5,767 pixels flagged at a near-infrared decrease threshold of 0.08. These are candidates for visual review, not a validated solar-panel footprint.
 
 ![Mojave Sentinel-2 true color images and NIR change map](mojave_sentinel2_change.png)
+
+**What this shows:** The left and middle images show the same area on two dates. The final panel highlights pixels with a specified near-infrared decline; colored pixels are candidates for inspection, not a validated construction footprint.
 
 ## Reproduce the analyses
 

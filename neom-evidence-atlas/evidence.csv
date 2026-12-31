@@ -1,0 +1,17 @@
+id,source_id,subject,kind,value,unit,qualifier,note
+E01,S1,Land survey coverage,number,5948,km²,reported,Combined two land surveys
+E02,S1,Recorded archaeological sites,number,2000,sites,greater_than,Authors report more than this threshold
+E03,S1,Land surveys,number,2,surveys,reported,2022–2023
+E04,S1,Stone cairns,feature,,sites,mentioned,Model typology example; no count published
+E05,S1,Stone circles,feature,,sites,mentioned,Model typology example; no count published
+E06,S1,Machine-learning model variants,number,5,models,reported,Not five equally sized artifact or site classes
+E07,S2,Regional settlement and mobility,theme,,,interpretation,Study interprets cultural and environmental influences
+E08,S2,Cultural and technological exchange,theme,,,interpretation,Regional connections to Levant and Arabia
+E09,S3,Paleolithic to Late Islamic,chronology,,,scope,Presentation title and broad research scope; not counts by period
+E10,S4,Simple cairns,feature,,sites,mentioned,Independent imagery interpretation
+E11,S4,Ringed cairns,feature,,sites,mentioned,Independent imagery interpretation
+E12,S4,Pendant cairns,feature,,sites,mentioned,Independent imagery interpretation
+E13,S4,Ringed enclosures,feature,,sites,mentioned,Independent imagery interpretation
+E14,S4,Probable V-shaped kites,feature,32,structures,reported,Independent estimate of probable structures; not field-verified counts
+E15,S4,Possible mustatils,feature,,sites,mentioned,Independent imagery interpretation; two small groups reported
+E16,S4,Stone-walled enclosures,feature,,sites,mentioned,Independent imagery interpretation

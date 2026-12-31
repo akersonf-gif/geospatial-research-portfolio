@@ -5,6 +5,8 @@ A public-data spatial study in the vicinity of the Federal Boulevard De-channeli
 
 ![Analytical atlas](Chollas_Creek_Atlas.png)
 
+**What this shows:** The map compares land surface sealing in distance bands from the drainage axis. The nearest band is about 63% impervious, showing existing urban pressure rather than a measured restoration effect.
+
 ### Research question
 How does the physical setting of a mapped drainage corridor intersect with established urban development? Can a reproducible proximity analysis contextualize restoration without implying hydrological effects or surveying private resources?
 
@@ -28,6 +30,8 @@ The City of San Diego announced the $11 million project in June 2026. Its aims i
 The nearest band is estimated at about 63% impervious surface, roughly 3.6 percentage points higher than the outer two bands. All three bands have small positive changes (<0.4 percentage points) across epochs, which should not be interpreted as statistically significant or evidence of a particular construction activity. The major finding is established urban sealing near the waterway, not a dramatic change through time.
 
 ![Elevation sections](Terrain_Transects.png)
+
+**What this shows:** The three profiles show regional terrain relief varies by roughly 20–34 m; they are not measured water depths or a flood model.
 
 Sampled cross-valley relief varies from about 20 to 34 m along these transects. This shows the surrounding terrain varies considerably even within a short study reach. Actual hydraulics depend on channel geometry, culverts, storm events, soils, drainage infrastructure, and design; those data are outside this study.
 

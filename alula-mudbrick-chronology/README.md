@@ -3,6 +3,8 @@
 
 ![Original chronological interval chart](outputs/mortar_chronology.jpg)
 
+**What this shows:** Horizontal bands are separate published calibrated date intervals, not single construction dates. Gaps between bands indicate alternatives in the reported calibration.
+
 **Research question:** How does the choice of organic material influence interpretation of radiocarbon results collected in standing and excavated built-heritage contexts?
 
 This independent, AI-assisted Python study reuses numerical data from a peer-reviewed 2024 AlUla Old Town radiocarbon paper. It connects Fallon’s experience monitoring utility trenches in the streets of Old Town, including Incense Street, and the separate inclined retaining wall project, to archaeological evidence and scientific documentation. Fallon did not survey or restore the mudbrick buildings or collect the samples analysed here. This is not an employer deliverable or a claim of original laboratory research.
@@ -24,6 +26,8 @@ This independent, AI-assisted Python study reuses numerical data from a peer-rev
 The published results contain multiple separated calendar intervals; six have the open-ended upper label “post-1950.” The analysis preserves these separate intervals and their original percentages. It does not replace them with one continuous age span or estimate a mean construction date.
 
 ![Original paired-material comparison](outputs/material_comparisons.jpg)
+
+**What this shows:** Compare charcoal and fiber dates from paired contexts. Two northern pairs have no overlapping intervals, illustrating why older residual charcoal may complicate wall dating.
 
 Two paired contexts illustrate a key interpretive problem. In U54 and U74 (northern standing-wall contexts), the charcoal and fiber samples **do not share any of their listed 2σ intervals**. In U687, charcoal and fiber from separate excavated southern walls have identical listed calibrated intervals; the later soil layer is retained as a separate sample. The overlap checks are descriptive only, not formal significance tests or probabilities that construction was simultaneous.
 

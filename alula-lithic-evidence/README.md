@@ -3,6 +3,8 @@
 
 ![Source-based artifact evidence overview](outputs/lithic_evidence.jpg)
 
+**What this shows:** The counts show the scale of the documented survey, while the typological illustrations explain why diagnostic handaxes and flakes support earlier and later Paleolithic presence. The survey evidence led to a recommendation to avoid development.
+
 [Open the interactive artifact evidence dashboard (download HTML)](index.html) · [Evidence data](data/evidence.csv) · [Survey metrics](data/metrics.csv)
 
 Independent portfolio analysis of a published 2023 conference case study. This is not a new excavation report, artifact catalog, unreported dataset or claim of independent field discoveries. Fallon identified case-study Site 3 as matching her Local Building Materials assignment; the publication anonymizes the locations and does not independently establish the project name or her individual role. All discovery and conservation conclusions are attributed to the published Chronicle Heritage team.
@@ -33,6 +35,8 @@ The interactive dashboard can be regenerated with `python make_dashboard.py`. No
 **Comparative finds from other Arabian sites (not AlUla Site 3).**
 
 ![Published photographs of comparative Arabian stone tools, not AlUla specimens](figures/Groucutt_2021_Comparative_Fig3.jpg)
+
+**What this shows:** These published photos provide comparative visual examples of Arabian stone tools from other sites, not the specimens Fallon’s team recorded.
 
 Image credit: Groucutt et al. (2021), Nature 597:376–380, Fig. 3, [DOI](https://doi.org/10.1038/s41586-021-03863-y), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cropped from published page to retain the original figure and its age labels, resized and encoded as JPEG. The labeled ages apply only to the comparative finds pictured, not Site 3.
 

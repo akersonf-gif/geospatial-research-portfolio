@@ -4,6 +4,8 @@
 
 ![Public street chainage, terrain context, and illustrative monitoring effort scenarios](outputs/old_town_street_atlas.jpg)
 
+**What this shows:** The public pedestrian-route map and elevation profile place heritage street monitoring in context; the workload bars use hypothetical widths. None of the shown scenarios is a surveyed trench.
+
 This independent, AI-assisted geospatial portfolio study is inspired by Fallon's 2023 archaeological monitoring assignment during utility renewal in AlUla Old Town, Saudi Arabia. Her fieldwork involved observing ground disturbance and documenting trench features using scaled drawings and photogrammetry. It is separate from the 2024 Inclined Retaining Wall excavation.
 
 The project context is documented by the Royal Commission for AlUla contractor's design lead in the [IMOTEP Architects Old Town project portfolio](https://imoteparchitects.com/projects/old-town/). The wider 2021–2023 program restored 19 traditional buildings and activated over 40 shops. The published site context describes about 900 mudbrick buildings across approximately 16 ha, and a ~700 m souq street and lane.
@@ -32,6 +34,8 @@ The selected path is a public map feature, not the official restoration boundary
 ## Conservation above, archaeology below
 
 ![Original conceptual cross section](outputs/conceptual_monitoring_section.jpg)
+
+**What this shows:** The drawing illustrates how a modern street, standing architecture and subsurface evidence can intersect. It is a conceptual cross-section, not an actual excavation section.
 
 A public street forms an interface between standing earthen architecture, modern infrastructure and subsurface archaeological contexts. The original diagram illustrates the relationship at a conceptual level. It does not assert that a particular deposit was encountered, assign stratigraphic units, identify pipe positions or provide engineering dimensions.
 

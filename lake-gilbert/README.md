@@ -4,6 +4,8 @@
 
 ![Regional paleolake scenario maps](outputs/lake_gilbert_maps.jpg)
 
+**What this shows:** The two maps show modeled connected water extent for published shoreline elevation scenarios. A 26 m change corresponds to approximately 194 km² more modeled water surface.
+
 Grass Valley, Nevada, was once occupied by pluvial Lake Gilbert. Today, the basin floor is a remnant playa surrounded by mountain ranges. This independent, AI-assisted portfolio study connects to Fallon's University of Utah field seasons in Grass Valley (2018–2020), where the research team investigated ancient lakeshore environments and early human adaptation.
 
 **Research question:** What would the former lake's extent and volume look like at two approximate water levels published in the scientific literature, if projected onto present-day terrain?
@@ -13,6 +15,8 @@ The maps are **scenario reconstructions**, not verified prehistoric shorelines o
 [**Interactive lake-level explorer**](index.html) — download the HTML and open it locally in a browser; move the water level from 1,714 to 1,752 m, view the changing connected lake area, and inspect the corresponding volume and maximum modeled depth.
 
 ![Oblique perspective of modeled highstand](outputs/lake_gilbert_3d.jpg)
+
+**What this shows:** The oblique model helps visualize the broad shallow basin and surrounding relief. It uses modern elevation data with vertical exaggeration, not a prehistoric photograph.
 
 ## Key findings
 
@@ -28,6 +32,8 @@ An independent 1986 landform/vegetation study reports mapping approximately 400 
 ## Water-level sensitivity
 
 ![Hypsometry, storage and cross section](outputs/lake_gilbert_hypsometry.jpg)
+
+**What this shows:** The curves show how area and volume respond to water-level changes; the cross-section illustrates basin shape. Sensitivity ranges are scenarios, not certainty about actual paleolake levels.
 
 The model calculates connected area and volume across 39 one-meter water levels, rather than assuming the nominal literature elevations are exact. The 1,724 m scenario spans roughly 189–238 km² if the water level changes by ±2 m. The 1,750 m scenario spans roughly 399–419 km² under the same illustrative perturbation. These are **sensitivity ranges, not statistical confidence intervals**; they do not account for all paleotopographic, dating, or geologic uncertainties.
 

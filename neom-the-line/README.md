@@ -4,6 +4,8 @@
 
 ![Four-date annotated satellite timeline](outputs/neom_timeline.jpg)
 
+**What this shows:** Four satellite dates show the coastal landscape changing from a pre-announcement baseline to visible construction disturbances. They demonstrate observable change, not the completion status of the entire development.
+
 A six-year, same-season satellite comparison of the western coastal segment of NEOM's planned linear city in Tabuk Province, Saudi Arabia. This independent, AI-assisted portfolio study uses genuine public Earth-observation data. It is informed by Fallon's archaeological field survey experience in the wider NEOM region in 2022, but is not a past employer deliverable or a claim that she worked on the construction features mapped here.
 
 **Research question:** What physical changes are visible in a fixed coastal study window before The Line was announced, during early earthworks, and in the most recent available acquisition?
@@ -35,6 +37,8 @@ The original public concept was announced in January 2021; the 2020 image is thu
 
 ![Four-date western cut with annotated trace](outputs/neom_coastal_cut.jpg)
 
+**What this shows:** The annotated trace shows a visible cut growing from about 2.9 km in 2022 to 3.5 km in 2024; a similarly traceable length remains in 2026. The image cannot measure its depth.
+
 A manually interpreted centerline traces the prominent continuous coastal cut only. At the 20 m analysis/display scale:
 
 - 2020: the later feature is not discernible.
@@ -49,6 +53,8 @@ This is a conservative visible-length proxy for one selected segment. Endpoints 
 ## Identifying new rectangular land-use features
 
 ![Two compound envelopes on the 2024 and 2026 satellite images](outputs/neom_compounds.jpg)
+
+**What this shows:** The outlines identify two new rectangular land-use envelopes, about 70 ha together, not total building area or verified compound functions.
 
 Two geometrically distinct rectangular compounds become discernible between the sampled 2022 and 2024 dates; both are visible in 2026. Approximate manually traced outer envelopes are ~14 ha and ~56 ha, for ~70 ha combined. These polygons include open space, vegetation and roads inside the outline; they are **not** roof area or total land disturbance. The same coarse outline fits both later images, so no small year-to-year expansion is asserted. A one-display-pixel (20 m) boundary sensitivity gives approximately 9.5 ha combined; it is an illustrative perimeter sensitivity, not a statistical confidence interval.
 

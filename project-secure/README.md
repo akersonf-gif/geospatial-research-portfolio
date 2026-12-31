@@ -3,6 +3,8 @@
 
 ![Project SECURE reporting audit](figures/reporting-audit.png)
 
+**What this shows:** The bars show how many of the program's 39 assets are represented by published category totals. Phase 2 has seven assets with unspecified categories; this is a reporting gap, not missing or damaged sites.
+
 A protective intervention brings its own archaeological footprint. Heritage impact assessment (HIA) makes the conservation question explicit: **how can an intervention protect heritage while respecting the archaeological fabric, landscape setting and visitor experience?**
 
 This independent portfolio study draws on publicly reported results from a project in which Fallon Akerson participated as an archaeological monitor in 2024. It is retrospective desk-based analysis, not Fallon’s original field dataset, an official RCU report, or a claim to have led the whole program.
@@ -24,6 +26,8 @@ The RCU presentation separately refers to an initial plan involving 24 Phase 1 s
 
 ![General heritage assessment lifecycle](figures/conservation-workflow.png)
 
+**What this shows:** This conceptual workflow explains how field observations feed assessment, mitigation decisions and monitoring. It does not estimate conservation effectiveness.
+
 | Assessment stage | Evidence input | Conservation purpose |
 |---|---|---|
 | Scope and baseline | Field descriptions, condition and setting | Define the heritage values an intervention must respect |
@@ -34,6 +38,12 @@ The RCU presentation separately refers to an initial plan involving 24 Phase 1 s
 The public RCU presentation reports that the HIA process informed recording of additional features, water-management considerations, revisions to interventions, selection of excavation methods and collaboration among project disciplines. The contractor reports archaeological monitoring during implementation.
 
 These are **qualitative examples of assessment informing conservation**, not measured before-and-after outcomes. A numerical effectiveness score would require consistent condition assessments, monitoring records, defined outcome measures and authorized access. None are available in the sources reviewed. This study therefore deliberately does not generate such a score.
+
+## Protecting a living landscape | regional heritage context
+
+![Project SECURE public heritage corridor and 39-asset scope](heritage-context/project_secure_heritage_context.png)
+
+**What this shows:** Four public visitor landmarks placed in schematic north–south order to introduce AlUla’s heritage setting. The separate dot chart gives actual reported totals: 22 Phase 1 and 17 Phase 2 assets. The public sources do not identify these four landmarks as members of the program. The diagram is not a geographic inventory or fence map. [Read source notes and reproduce the graphic](heritage-context/README.md).
 
 ## Data lineage and quality rules
 

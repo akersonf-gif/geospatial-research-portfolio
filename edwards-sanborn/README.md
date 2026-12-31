@@ -3,6 +3,8 @@
 
 ![Desert Archives regional atlas](Desert_Archives_Atlas.jpg)
 
+**What this shows:** The terrain panel shows the broad desert setting; the bars compare land evaluated with land leased and documented sites with sites undergoing recovery. 157 of 253 reported sites received recovery work, not necessarily destruction.
+
 Independent public-data GIS and Python study inspired by Fallon's Phase III data recovery work for Statistical Research, Inc. at Edwards AFB (2022). This is not an original employer GIS project or a map of archaeological features. No site coordinates, project-level boundaries, excavation locations, or cultural resource predictions are shared.
 
 ### What the public record reveals
