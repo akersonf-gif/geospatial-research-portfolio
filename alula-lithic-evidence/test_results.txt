@@ -1,0 +1,6 @@
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
+Filter logic and initial evidence-card counts pass.

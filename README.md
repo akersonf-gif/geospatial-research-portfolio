@@ -1,7 +1,7 @@
 # Geospatial Analysis Portfolio
 ### Fallon Akerson | Archaeology · GIS · Remote Sensing · Python
 
-Eight public-source case studies connecting archaeological field experience to practical Earth observation, terrain analysis, coastal change and research communication.
+Nine public-source case studies connecting archaeological field experience to practical Earth observation, terrain analysis, coastal change and research communication.
 
 > **About this portfolio:** Independent, AI-assisted learning demonstrations, executed in Python and grounded in public scientific data. They are not past employer deliverables, peer-reviewed research, or claims that Fallon performed these analyses during employment. No private employer records or precise archaeological site locations are included.
 
@@ -30,6 +30,14 @@ Inspired by Fallon's 2023 archaeological monitoring of utility trenches along Ol
 Using published laboratory radiocarbon data from 11 samples across six building units, this independent Python analysis compares 33 reported calendar intervals and paired charcoal/fiber results, with transparent source QA. No architectural fieldwork or original laboratory analysis is attributed to Fallon.
 
 ![AlUla mortar chronology](alula-mudbrick-chronology/outputs/mortar_chronology.jpg)
+
+### AlUla Paleolithic | From Stone to Story
+
+[Explore the artifact evidence study](alula-lithic-evidence/README.md) · [Interactive evidence atlas (download HTML)](alula-lithic-evidence/index.html)
+
+A reproducible audit of the 2023 Site 3 HIA publication that Fallon identifies with the Local Building Materials survey. The team's 60 newly recorded sites, 264 features and diagnostic lithics led to a conservation recommendation. Original schematic graphics, the published artifact-photo links and openly licensed comparative Arabian stone-tool photographs make the evidence accessible while preserving uncertainty and sensitive site locations.
+
+![Survey metrics and diagnostic evidence](alula-lithic-evidence/outputs/lithic_evidence.jpg)
 
 ### AlUla Project SECURE | Protecting heritage without losing context
 
