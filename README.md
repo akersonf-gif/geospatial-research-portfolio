@@ -1,7 +1,7 @@
 # Geospatial Analysis Portfolio
 ### Fallon Akerson | Archaeology · GIS · Remote Sensing · Python
 
-Nine public-source case studies connecting archaeological field experience to practical Earth observation, terrain analysis, coastal change and research communication.
+Eight public-source case studies connecting archaeological field experience to practical Earth observation, terrain analysis, heritage conservation and research communication.
 
 > **About this portfolio:** Independent, AI-assisted learning demonstrations, executed in Python and grounded in public scientific data. They are not past employer deliverables, peer-reviewed research, or claims that Fallon performed these analyses during employment. No private employer records or precise archaeological site locations are included.
 
@@ -65,15 +65,7 @@ Inspired by three University of Utah field seasons in Grass Valley, Nevada. A re
 
 ![Lake Gilbert modeled water-level scenarios](lake-gilbert/outputs/lake_gilbert_maps.jpg)
 
-### 02 | Fire Island: The life of a breach
-
-[Explore the full case study](fire-island/README.md) · [Interactive LiDAR comparison (download HTML)](fire-island/index.html) · [Source metadata](fire-island/source.json)
-
-Inspired by Fallon's Fire Island archaeological fieldwork in January 2023. Three public airborne LiDAR surveys from 2010, 2013 and 2022 show the Old Inlet area before Hurricane Sandy, during the open breach and near natural closure. In a fixed shared data footprint, area at or above +0.50 m NAVD88 decreased from 79.04 to 71.49 ha, then recovered to 76.51 ha. Includes elevation difference maps, 3D terrain and sensitivity analysis.
-
-![Fire Island LiDAR timeline](fire-island/outputs/fire_island_timeline.jpg)
-
-### 03 | Mojave solar development: satellite change detection
+### 02 | Mojave solar development: satellite change detection
 
 [Open the notebook](04_mojave_sentinel2_change.ipynb) · [Data provenance](mojave_sentinel2_metadata.json)
 
@@ -98,7 +90,6 @@ python run_checks.py  # Mojave notebook smoke test
 - **OpenStreetMap and Copernicus GLO-30:** Public road geometry and surface elevation for AlUla Old Town; see its source and ODbL attribution.
 - **RCU and Chronicle Heritage:** Public Project SECURE factual aggregate counts and assessment context, with original analysis and figures.
 - **USGS 3DEP:** [National Map elevation service](https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer), Lake Gilbert terrain.
-- **NOAA / USACE:** [Digital Coast LiDAR archive](https://registry.opendata.aws/noaa-coastal-lidar/), Fire Island coastal elevation; individual source agencies credited in the case study.
 - Sources for project history, scientific reference levels and limitations appear in each study's README.
 
 [LinkedIn](https://www.linkedin.com/in/fallon-akerson-8a3155183/) · [Kaggle](https://www.kaggle.com/fallonakerson)
