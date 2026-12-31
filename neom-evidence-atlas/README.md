@@ -11,14 +11,14 @@
 ### Finding
 Crawford et al. (2025) report >2,000 sites across 5,948 km² and two land surveys in 2022–23. The abstract names cairns and stone circles as examples for their five models but provides no per-type counts. Jameson et al. (2025) interpret the terrestrial evidence in terms of regional mobility and exchange. No numerical allocation of the 2,000+ sites by type or period is published in these abstracts.
 
-The independent 2022 EAMENA article reports probable V-shaped kites (32 structures), with other types discussed qualitatively. That count belongs only to the separate remote-sensing study, not Fallon's employer survey; no ground verification was conducted in that independent study. It cannot be merged with the NEOM totals.
+The independent 2022 EAMENA article (Section 3) reports 32 probable V-shaped kites and describes two groups of possible mustatil-type structures: two examples and at least six others, yielding a derived minimum of eight. Those counts belong only to the separate remote-sensing study, not Fallon’s employer survey; no ground verification was conducted in that independent study. They cannot be merged with the NEOM totals. Other comparative records in this register do not encode full-survey counts; the paper also gives some partial counts for predicted impact areas (Section 4.4), which are not equivalent to full-survey totals. EAMENA states that its underlying site records require registration to access. No such records were retrieved or republished.
 
 ### Technical work demonstrated
 - Relational SQLite schema with source and evidence tables joined by foreign key.
-- Vocabulary and CHECK constraints distinguish exact published numbers, strict lower bounds, qualitative evidence and unknown values.
+- Vocabulary and CHECK constraints distinguish exact published numbers, strict and inclusive lower bounds, qualitative evidence and unknown values.
 - SQL views provide provenance and isolate per-feature count coverage by source. Unknown counts remain NULL, never zero.
-- Python ingestion, six integrity checks, reproducible visualization and a standalone filterable evidence register.
-- The 16 records are claims extracted from published sources, **not 16 actual archaeological sites**.
+- Python ingestion, integrity checks, reproducible visualization and a standalone filterable evidence register.
+- The 16 records encode selected claims from published sources, **not 16 actual archaeological sites**.
 
 Run:
 ```bash

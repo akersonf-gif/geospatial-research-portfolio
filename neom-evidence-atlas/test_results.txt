@@ -1,1 +1,1 @@
-PASS: database integrity, foreign keys, 16 source-linked records, strict lower bound, no invented zeros, source ownership, independent count.
+PASS: database integrity, foreign keys, 16 source-linked records, strict and inclusive lower bounds, no invented zeros, source ownership, two independently sourced counts.

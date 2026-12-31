@@ -10,7 +10,10 @@
     1.0,
     1.5,
     2.0
-  ]
+  ],
+  "endpoint_distance_m": 569.5,
+  "path_to_endpoint_ratio": 1.016,
+  "segment_count": 14,
+  "median_digitized_segment_length_m": 34.85
 }
-PASS: real route, source raster hash, projected length, finite profile, bins and original illustrative figures
-PASS: embedded interactive viewer JavaScript syntax.
+PASS: real route, source raster hash, projected length, finite profile, measured route and profile

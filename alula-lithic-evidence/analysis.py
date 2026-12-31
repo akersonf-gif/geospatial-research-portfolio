@@ -17,7 +17,7 @@ def figure(m,e,s):
     fig=plt.figure(figsize=(14,8),facecolor='#192921')
     fig.text(.06,.92,'FROM STONE TO STORY',fontsize=28,weight='bold')
     fig.text(.06,.875,'Stone, Water & the HIA Decision • AlUla Site 3 | Published evidence',fontsize=13,color='#c5d6bb')
-    for i,(value,label) in enumerate([('2.85','km² surveyed'),('60','new sites'),('264','features'),('≥6','confirmed Paleolithic tools')]):
+    for i,(value,label) in enumerate([('2.85','km² study area'),('60','new sites'),('264','features'),('≥6','confirmed Paleolithic tools')]):
         x=.06+i*.235
         fig.text(x,.77,value,fontsize=36,weight='bold',color='#e9c38e')
         fig.text(x,.73,label,fontsize=11)

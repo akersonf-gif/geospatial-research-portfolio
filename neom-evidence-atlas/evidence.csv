@@ -8,10 +8,10 @@ E06,S1,Machine-learning model variants,number,5,models,reported,Not five equally
 E07,S2,Regional settlement and mobility,theme,,,interpretation,Study interprets cultural and environmental influences
 E08,S2,Cultural and technological exchange,theme,,,interpretation,Regional connections to Levant and Arabia
 E09,S3,Paleolithic to Late Islamic,chronology,,,scope,Presentation title and broad research scope; not counts by period
-E10,S4,Simple cairns,feature,,sites,mentioned,Independent imagery interpretation
-E11,S4,Ringed cairns,feature,,sites,mentioned,Independent imagery interpretation
-E12,S4,Pendant cairns,feature,,sites,mentioned,Independent imagery interpretation
-E13,S4,Ringed enclosures,feature,,sites,mentioned,Independent imagery interpretation
+E10,S4,Simple cairns,feature,,sites,mentioned,Independent imagery interpretation; no full-survey count reported
+E11,S4,Ringed cairns,feature,,sites,mentioned,Independent imagery interpretation; no full-survey count reported
+E12,S4,Pendant cairns,feature,,sites,mentioned,Independent imagery interpretation; no full-survey count reported
+E13,S4,Ringed enclosures,feature,,sites,mentioned,Independent imagery interpretation; no full-survey count reported
 E14,S4,Probable V-shaped kites,feature,32,structures,reported,Independent estimate of probable structures; not field-verified counts
-E15,S4,Possible mustatils,feature,,sites,mentioned,Independent imagery interpretation; two small groups reported
-E16,S4,Stone-walled enclosures,feature,,sites,mentioned,Independent imagery interpretation
+E15,S4,Possible mustatil-type structures,feature,8,structures,at_least,Section 3 reports two examples plus at least six in a second possible cluster; derived minimum not field-verified
+E16,S4,Stone-walled enclosures,feature,,sites,mentioned,Independent imagery interpretation; no full-survey count reported

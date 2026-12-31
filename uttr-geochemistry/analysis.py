@@ -35,7 +35,7 @@ def make():
     fig.text(.07,.93,'THE STONE SIGNATURE',fontsize=32,weight='bold',color=INK)
     fig.text(.07,.88,'Great Salt Lake Desert • XRF reference-source fingerprints',fontsize=15,color=MUTED)
     ax=fig.add_axes([.22,.27,.66,.50])
-    ax.imshow(z,aspect='auto',cmap=cmap,vmin=-2,vmax=2)
+    ax.imshow(z,aspect='auto',cmap=cmap,vmin=-2.1,vmax=2.1)
     for i in range(7):
         for j in range(6):
             ax.text(j,i,f'{mean[i,j]:,.0f} ± {sd[i,j]:,.0f}',ha='center',va='center',fontsize=10.5,color='white' if z[i,j]>1 else INK)
@@ -44,8 +44,8 @@ def make():
     for spine in ax.spines.values():spine.set_visible(False)
     cb=fig.colorbar(ax.images[0],cax=fig.add_axes([.905,.30,.017,.43]))
     cb.set_label('Relative mean within element')
-    fig.text(.07,.19,'203 geological specimens in 7 reference groups • 6 elements • reported mean ± SD (ppm)',fontsize=15,weight='bold')
-    fig.text(.07,.12,'Color = standardized group mean across seven source means (unweighted). Values are publication summaries, not reconstructed measurements.',fontsize=11,color=MUTED)
+    fig.text(.07,.19,'203 geological specimens in 7 reference groups • 6 elements • reported mean ± spread (ppm)',fontsize=15,weight='bold')
+    fig.text(.07,.12,'Color = standardized group mean across seven source means (unweighted). Published ± terms are treated as SD for screening only; the paper does not specify their meaning.',fontsize=11,color=MUTED)
     fig.text(.07,.06,'Source: Freund et al. (2025), IAOS Bulletin 74, Table 1, p. 5. Independent AI-assisted portfolio analysis.',fontsize=10,color=MUTED)
     fig.savefig(P/'outputs/source_fingerprints.jpg',dpi=150,facecolor=BG,bbox_inches='tight',pad_inches=.35);plt.close(fig)
     # Pairwise screen: matrix, targeted comparison explicitly discussed by authors.
@@ -61,7 +61,7 @@ def make():
     for i in range(7):
         for j in range(7):
             ax.text(j,i,'—' if i==j else f'{d[i,j]:.2f}',color='white' if d[i,j]>d.max()*.55 else INK,ha='center',va='center',fontsize=10)
-    ax.set_title('RMS standardized mean gap (6 elements)',fontsize=12)
+    ax.set_title('RMS standardized gap (assuming SD)',fontsize=12)
     ax2=fig.add_axes([.65,.32,.27,.44],facecolor=BG)
     v=gaps[2,6]
     ax2.barh(range(6),v,color=[COPPER if i in [2,4] else PALE for i in range(6)])
@@ -69,9 +69,9 @@ def make():
     for i,x in enumerate(v):ax2.text(x+.05,i,f'{x:.2f}',va='center',fontsize=10)
     ax2.spines[['top','right','left','bottom']].set_visible(False);ax2.tick_params(length=0);ax2.grid(axis='x',alpha=.15)
     fig.text(.06,.23,'Why it matters: the article notes that Currie Hills and Flat Hills E may be confused.',fontsize=15,weight='bold')
-    fig.text(.06,.18,'This independent screen uses pooled within-group SD, not multivariate covariance, classification accuracy, or a probability of correct assignment.',fontsize=11,color=MUTED)
+    fig.text(.06,.18,'The paper does not identify its ± terms; these are treated as SD for an exploratory pooled-spread screen, not classification.',fontsize=11,color=MUTED)
     fig.text(.06,.11,'No individual observations, simulated sample clouds, confidence ellipses or geographic coordinates are used.',fontsize=11,color=MUTED)
-    fig.text(.06,.06,'Data: Freund et al. (2025), Table 1, p. 5 and discussion p. 9. Larger gaps indicate larger differences only under this descriptive metric.',fontsize=10,color=MUTED)
+    fig.text(.06,.06,'Data: Freund et al. (2025), Table 1, p. 5 and discussion p. 9. Interpret gaps only under this stated assumption.',fontsize=10,color=MUTED)
     fig.savefig(P/'outputs/source_separation.jpg',dpi=150,facecolor=BG,bbox_inches='tight',pad_inches=.35);plt.close(fig)
     # Artifact material mix
     fig=plt.figure(figsize=(14,7),facecolor=BG);fig.text(.06,.92,'MATERIAL CHOICE IN THE FIELD RECORD',fontsize=27,weight='bold');fig.text(.06,.85,'2023 survey results as reported in Freund et al. (2025), p. 10',fontsize=15,color=MUTED)

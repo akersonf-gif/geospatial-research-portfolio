@@ -7,9 +7,9 @@ CREATE TABLE evidence (
  id TEXT PRIMARY KEY, source_id TEXT NOT NULL REFERENCES sources(source_id),
  subject TEXT NOT NULL, kind TEXT NOT NULL CHECK(kind IN ('number','feature','theme','chronology')),
  value REAL CHECK(value IS NULL OR value >= 0),
- unit TEXT, qualifier TEXT NOT NULL CHECK(qualifier IN ('reported','greater_than','mentioned','interpretation','scope')),
+ unit TEXT, qualifier TEXT NOT NULL CHECK(qualifier IN ('reported','greater_than','at_least','mentioned','interpretation','scope')),
  note TEXT NOT NULL,
- CHECK((qualifier IN ('reported','greater_than') AND value IS NOT NULL AND unit IS NOT NULL AND unit <> '')
+ CHECK((qualifier IN ('reported','greater_than','at_least') AND value IS NOT NULL AND unit IS NOT NULL AND unit <> '')
  OR (qualifier IN ('mentioned','interpretation','scope') AND value IS NULL))
 );
 CREATE VIEW evidence_with_provenance AS

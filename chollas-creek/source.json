@@ -1,0 +1,16 @@
+{
+  "retrieved": "2026-12-31",
+  "crs": "EPSG:26911",
+  "usgs_dem": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-117.117%2C32.708%2C-117.087%2C32.738&bboxSR=4326&imageSR=26911&size=600%2C700&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+  "nlcd_2001": "https://www.mrlc.gov/geoserver/mrlc_display/NLCD_2001_Impervious_L48/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=mrlc_display%3ANLCD_2001_Impervious_L48&CRS=EPSG%3A26911&BBOX=489000%2C3618000%2C493000%2C3622000&WIDTH=134&HEIGHT=134&FORMAT=GeoTIFF",
+  "nlcd_2021": "https://www.mrlc.gov/geoserver/mrlc_display/NLCD_2021_Impervious_L48/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=mrlc_display%3ANLCD_2021_Impervious_L48&CRS=EPSG%3A26911&BBOX=489000%2C3618000%2C493000%2C3622000&WIDTH=134&HEIGHT=134&FORMAT=GeoTIFF",
+  "osm": "https://www.openstreetmap.org/api/0.6/map?bbox=-117.117,32.708,-117.087,32.738",
+  "osm_original_sha256": "0cca17571d420aaa1d2fcd28f7159998e01d175707bde77cba06b01584aa3831",
+  "osm_license": "ODbL 1.0, https://www.openstreetmap.org/copyright",
+  "sha256": {
+    "elevation.tif": "abe07060822f412051ecb02f2a8ab734a37ef74fa1418b31d1f4593b2b2646a8",
+    "impervious_2001.tif": "271fe91cced7cb15336a74d5ec72d42b2ce2b2d1423aef49ca004327b57ee856",
+    "impervious_2021.tif": "9462a4e27781bb2d160fe6919e1025d335ff6ad2d95f3ced80279dcd20282d18",
+    "osm_context.json": "d19fd3ef1410bb8f5c0befcffbc0bf93da442b27b77ca0882a695627d3739fa2"
+  }
+}

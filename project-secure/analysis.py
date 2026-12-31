@@ -56,12 +56,12 @@ def render(result):
     import matplotlib.pyplot as plt
     from matplotlib.patches import FancyBboxPatch
     plt.rcParams.update({"font.family":"DejaVu Sans", "font.size":11})
-    dark="#162E30"; paper="#F7F3EB"; muted="#536365"; gold="#CB975B"; teal="#347E79"; coral="#A44A39"
+    dark="#35271F"; paper="#F7F3EB"; muted="#655748"; gold="#CB975B"; teal="#9D4B33"; coral="#69453A"
     fig=plt.figure(figsize=(12,8), facecolor=paper)
     fig.text(.065,.94,"AlUla | Project SECURE",color=dark,fontsize=29,weight="bold")
     fig.text(.067,.897,"A public-source heritage assessment and reporting audit",color=muted,fontsize=14)
     for x,num,label in [(.07,str(result["program_total"]),"Reported portfolio"),(.39,str(result["category_listed_total"]),"Category-listed records"),(.71,str(result["unallocated_total"]),"Unallocated in summary")]:
-        fig.patches.append(FancyBboxPatch((x-.015,.74),.275,.105,boxstyle="round,pad=0.012,rounding_size=0.012",transform=fig.transFigure,facecolor="#E8EDE6",edgecolor="none"))
+        fig.patches.append(FancyBboxPatch((x-.015,.74),.275,.105,boxstyle="round,pad=0.012,rounding_size=0.012",transform=fig.transFigure,facecolor="#EBDFCE",edgecolor="none"))
         fig.text(x,.782,num,color=dark,fontsize=30,weight="bold")
         fig.text(x,.753,label,color=muted,fontsize=11)
     ax=fig.add_axes([.16,.41,.77,.25],facecolor=paper)
@@ -102,7 +102,7 @@ def render(result):
     ]
     for i,(num,title,desc) in enumerate(stages):
         x=.065+i*.233
-        fig.patches.append(FancyBboxPatch((x,.30),.208,.37,boxstyle="round,pad=0.012,rounding_size=0.012",transform=fig.transFigure,facecolor="#E8EDE6",edgecolor="none"))
+        fig.patches.append(FancyBboxPatch((x,.30),.208,.37,boxstyle="round,pad=0.012,rounding_size=0.012",transform=fig.transFigure,facecolor="#EBDFCE",edgecolor="none"))
         fig.text(x+.016,.59,num,fontsize=18,color=teal,weight="bold")
         fig.text(x+.016,.495,title,fontsize=15,color=dark,weight="bold")
         fig.text(x+.016,.372,desc,fontsize=10.5,color=muted,linespacing=1.35)

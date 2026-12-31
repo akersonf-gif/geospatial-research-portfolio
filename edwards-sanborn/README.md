@@ -3,7 +3,7 @@
 
 ![Desert Archives regional atlas](Desert_Archives_Atlas.jpg)
 
-**What this shows:** The terrain panel shows the broad desert setting; the bars compare land evaluated with land leased and documented sites with sites undergoing recovery. 157 of 253 reported sites received recovery work, not necessarily destruction.
+**What this shows:** The relief-shaded terrain panel shows broad desert topography with a legend for elevations before shading. Bar lengths compare acres evaluated, considered for leasing, and ultimately included; the second plot distinguishes the reported 253 sites from the 157 where archaeological data recovery took place. Data recovery is not a count of sites destroyed.
 
 Independent public-data GIS and Python study inspired by Fallon's Phase III data recovery work for Statistical Research, Inc. at Edwards AFB (2022). This is not an original employer GIS project or a map of archaeological features. No site coordinates, project-level boundaries, excavation locations, or cultural resource predictions are shared.
 
@@ -19,7 +19,7 @@ SRI's 2025 outreach StoryMap documents the larger regional context: ancient lake
 
 - Actual USGS 3DEP elevation for a broad Antelope Valley rectangle, exported into NAD83 / UTM 11N (EPSG:26911), ~113.46 m grid; no sensitive site coordinates.
 - GDAL hillshade and slope derivatives; QGIS project with three raster layers and a nonspatial table of published aggregate counts.
-- Python validates source raster shape, finite elevation, and count/area relationships, then generates an original analytical atlas. Regional terrain is deliberately separated from archaeological counts; no spatial join or predictive analysis is possible with the public aggregate statistics.
+- Python validates source raster shape, finite elevation, duplicate metric identifiers and count/area relationships, then reads the source CSV to generate plotted values and derived percentages. Regional terrain is deliberately separated from archaeological counts; no spatial join or predictive analysis is possible with the public aggregate statistics.
 
 Download and extract the QGIS package. Open `Desert_Archives.qgz` in QGIS. The project uses relative paths. Toggle elevation, relief and slope in the layer panel; the published counts are nonspatial. To reproduce with QGIS Python and GDAL installed, run `QT_QPA_PLATFORM=offscreen /usr/bin/python3 build_atlas.py` in the extracted folder. Matplotlib and NumPy are also needed.
 

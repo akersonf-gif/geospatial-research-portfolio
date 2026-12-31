@@ -16,7 +16,7 @@ A six-year, same-season satellite comparison of the western coastal segment of N
 |---|---|
 | 162 km² | Fixed 18 × 9 km coastal window, not the entire NEOM development |
 | 4 dates | December 2020, 2022, 2024 and 2026 |
-| 99.30% | Of 405,000 aligned display-grid pixels pass quality checks in every scene |
+| 99.30% | Of 405,000 aligned display-grid pixels fall into accepted Sentinel-2 scene classes (vegetation, bare ground, water) and pass the stated reflectance checks in every scene |
 | ~3.5 km | Prominent coastal cut visually traceable in both 2024 and 2026 |
 | ~70 ha | Combined approximate outer envelope of two rectangular compounds visible in 2024 and 2026 |
 
@@ -65,15 +65,21 @@ Two geometrically distinct rectangular compounds become discernible between the 
 1. Select four real Sentinel-2 Level-2A December acquisitions covering the same western coastal window using the Earth Search STAC catalog. The scenes come from Sentinel-2A, 2B and 2C; same-season selection reduces but does not eliminate viewing and illumination differences.
 2. Crop their native 10 m red, green, blue and near-infrared bands to identical UTM zone 36N coordinates; average to a common 20 m grid. Use the native 20 m scene classification layer with nearest-neighbor sampling.
 3. Apply the band-specific STAC reflectance scale and offset, retaining the 2020 scene's zero offset rather than incorrectly applying the later −0.1 offset. Use a fixed contrast stretch for every RGB display. Color shifts can still reflect different processing baselines, atmosphere and illumination rather than physical change.
-4. Exclude nonaccepted scene-classification pixels and nodata for the quality statistic. RGB panels show all observed pixels for context. Do not equate a spectral change threshold with construction.
+4. For the quality statistic, accept only Sentinel-2 scene-classification codes 4 (vegetation), 5 (non-vegetated), and 6 (water); exclude nodata and values outside the stated reflectance range. RGB panels show all observed pixels for context. The 99.30% figure is a mask-acceptance rate, not a measured mapping accuracy or independent validation of pixels. Do not equate a spectral change threshold with construction.
 5. Compare visually continuous geometric features using the public imagery; calculate line lengths and polygon areas in projected coordinates. Cross-check the later imagery against the same boundaries and report approximate precision and interpretation limits.
 
 The outputs are derived from **real** satellite data. The analysis has been executed successfully. Run it again from this directory (requires internet access for the initial downloads, GDAL Python bindings, NumPy, Pillow and Matplotlib):
 
 ```bash
+# Install GDAL Python bindings compatible with your system GDAL first.
+python -m pip install -r requirements.txt
 python fetch.py
 python analyze.py
+python make_viewer.py
+node test_viewer.js  # optional UI logic test; requires Node.js
 ```
+
+The four live STAC metadata records were checked on 31 December 2026, and all 20 locally cached crop SHA-256 hashes matched the recorded hashes. The published figures and measurements reproduced from those crops. The 2024 and 2026 scenes contain distinct raster values.
 
 See [source metadata](source.json), [quality summary](outputs/quality_summary.csv), [fetch script](fetch.py), and [analysis script](analyze.py). The source metadata records acquisition timestamps, band URLs, reflectance scaling, crop hashes, and the fixed projected study window. A typical run retrieves only the necessary raster windows via cloud-optimized GeoTIFF range requests. The raw source imagery can be re-fetched; the figures and CSVs are included for immediate review.
 
@@ -95,3 +101,4 @@ See [source metadata](source.json), [quality summary](outputs/quality_summary.cs
 - Contains modified Copernicus Sentinel data (2020, 2022, 2024, 2026), via Element 84 Earth Search. No private employer data, restricted archaeological locations, or field documentation is used.
 
 This study is an illustrative visual interpretation of a limited public AOI. Remote sensing alone cannot establish causation, authorization, construction activity or archaeological impacts. Higher-resolution imagery and ground verification would be necessary for detailed feature classification and validation.
+

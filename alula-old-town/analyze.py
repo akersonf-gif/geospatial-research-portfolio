@@ -39,8 +39,9 @@ with open(out/'illustrative_monitoring_effort.csv','w') as f:
  w=csv.writer(f);w.writerow(['assumed_trench_width_m','length_public_route_m','hypothetical_plan_area_m2']);w.writerows([[width,round(L,2),round(width*L,2)] for width in widths])
 # These estimates quantify hypothetical field-record coverage, not verified pipe or trench geometry.
 summary={'mapped_path_length_m':round(L,2),'published_wider_program_extent_m_approx':700,'path_vertices':len(xy),'surface_context_elevation_min_m':round(el.min(),1),'surface_context_elevation_max_m':round(el.max(),1),'hypothetical_100m_documentation_bins':len(bins)-1,'assumed_width_scenarios_m':widths}
+summary.update({'endpoint_distance_m':round(float(np.linalg.norm(xy[-1]-xy[0])),2),'path_to_endpoint_ratio':round(float(L/np.linalg.norm(xy[-1]-xy[0])),3),'segment_count':len(segment),'median_digitized_segment_length_m':round(float(np.median(segment)),2)})
 (out/'summary.json').write_text(json.dumps(summary,indent=2))
-bg='#192c31';ink='#efe7d5';muted='#b7c7c1';gold='#efc581';teal='#84d0cb'
+bg='#252b32';ink='#efe7d5';muted='#b7c7c1';gold='#efc581';teal='#d5a171'
 plt.rcParams.update({'font.family':'DejaVu Sans','text.color':ink,'axes.titlecolor':ink,'axes.labelcolor':ink,'xtick.color':muted,'ytick.color':muted})
 cmap=LinearSegmentedColormap.from_list('earth',['#cebd99','#a49a80','#6b7668','#c4c3b5'])
 shade=LightSource(azdeg=315,altdeg=45).shade(z,cmap=cmap,norm=Normalize(z.min(),z.max()),dx=res,dy=res,blend_mode='soft')[:,:,:3]
@@ -62,18 +63,19 @@ ax.set_title('A  |  Public pedestrian route · chainage',loc='left',fontsize=13,
 ax.plot([25,125],[100,100],lw=3,color='white');ax.text(25,115,'100 m',color='white',weight='bold')
 ax.annotate('N',xy=(590,805),xytext=(590,735),ha='center',color='white',weight='bold',arrowprops={'arrowstyle':'->','color':'white','lw':2})
 for a in (b,c):
- a.set_facecolor('#233b40');a.grid(alpha=.13,color='white')
- for sp in a.spines.values():sp.set_color('#678286')
+ a.set_facecolor('#353e48');a.grid(alpha=.13,color='white')
+ for sp in a.spines.values():sp.set_color('#667381')
 b.plot(s,el,c=teal,lw=2.7,marker='o',ms=3)
 b.set(xlabel='Chainage (m)',ylabel='DSM elevation (m)',title='B  |  Generalized surface context (30 m grid)')
 b.text(.02,.03,'Not street grade, pipe invert, or actual trench depth.',transform=b.transAxes,fontsize=9,color=gold)
-c.barh([str(x) for x in widths],[L*x for x in widths],color=['#8fd2cc','#65b7b2','#3c8f94','#27717b'])
-for i,w in enumerate(widths):c.text(L*w+8,i,f'{L*w:,.0f}',va='center',fontsize=10,weight='bold')
-c.set(xlim=(0,L*2.23),xlabel='Illustrative plan area (m²)',ylabel='Assumed width (m)',title='C  |  Documentation effort scenarios')
+c.bar(np.arange(1,len(segment)+1),segment,color=teal)
+c.axhline(np.median(segment),ls='--',color=gold,label='Median segment')
+c.set(xlabel='Public OSM segment (north to south)',ylabel='Length (m)',title='C  |  Digitized route segments')
+c.set_xticks(np.arange(1,len(segment)+1));c.legend(loc='upper right',facecolor='#353e48',edgecolor='#667381',labelcolor=ink,framealpha=1)
 fig.text(.5,.96,'BENEATH THE SOUQ',ha='center',va='top',weight='bold',fontsize=28)
-fig.text(.5,.902,'AlUla Old Town  |  Public street geometry, terrain context and archaeological monitoring scenarios',ha='center',fontsize=12,color=muted)
+fig.text(.5,.902,'AlUla Old Town  |  Public street geometry, terrain context and measured route geometry',ha='center',fontsize=12,color=muted)
 fig.text(.5,.085,f'{L:.0f} m mapped pedestrian path  •  {len(xy)} vertices  •  19 buildings restored and 40+ shops activated in wider program (IMOTEP)',ha='center',color=gold,weight='bold')
-fig.text(.5,.05,'© OpenStreetMap contributors (ODbL) · Copernicus GLO-30 DSM · illustrative monitoring widths, not as-built utility or excavation data',ha='center',fontsize=9,color=muted)
+fig.text(.5,.05,'© OpenStreetMap contributors (ODbL) · Copernicus GLO-30 DSM · OSM digitization geometry, not a surveyed utility or excavation route',ha='center',fontsize=9,color=muted)
 fig.savefig(out/'old_town_street_atlas.jpg',dpi=135,facecolor=bg,pil_kwargs={'quality':92});plt.close(fig)
 # Original conceptual section: explicitly hypothetical layout, no physical pipe alignment or archaeological feature asserted.
 fig,ax=plt.subplots(figsize=(12,5.4),facecolor=bg)
@@ -97,4 +99,4 @@ fig.text(.5,.94,'CONSERVATION ABOVE  |  ARCHAEOLOGY BELOW',ha='center',weight='b
 fig.text(.5,.865,'Original conceptual cross-section illustrating the monitoring context; not to scale',ha='center',color=muted,fontsize=11)
 fig.text(.5,.06,'No actual trench dimensions, utility location, stratigraphy, discoveries or site-specific methods are represented.',ha='center',fontsize=10,color=muted)
 fig.savefig(out/'conceptual_monitoring_section.jpg',dpi=130,facecolor=bg,pil_kwargs={'quality':92});plt.close(fig)
-print(json.dumps(summary,indent=2));print('PASS: real route, source raster hash, projected length, finite profile, bins and original illustrative figures')
+print(json.dumps(summary,indent=2));print('PASS: real route, source raster hash, projected length, finite profile, measured route and profile')

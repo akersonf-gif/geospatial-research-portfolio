@@ -1,7 +1,7 @@
 # Geospatial Analysis Portfolio
 ### Fallon Akerson | Archaeology · GIS · Remote Sensing · Python
 
-Twelve independent case studies connecting archaeological field experience to practical Earth observation, terrain analysis, heritage conservation and research communication.
+Eleven public-data research case studies and one clearly separated synthetic training exercise connecting archaeological field experience to practical Earth observation, terrain analysis, heritage conservation and research communication.
 
 > **About this portfolio:** Independent, AI-assisted learning demonstrations, executed in Python and grounded in public scientific data. They are not past employer deliverables, peer-reviewed research, or claims that Fallon performed these analyses during employment. No private employer records or precise archaeological site locations are included.
 
@@ -9,7 +9,7 @@ Twelve independent case studies connecting archaeological field experience to pr
 
 [Explore the full case study](neom-the-line/README.md) · [Interactive comparison (download HTML)](neom-the-line/index.html) · [Source metadata](neom-the-line/source.json)
 
-A six-year construction chronology of the western coastal segment in Tabuk Province, Saudi Arabia, using actual December 2020, 2022, 2024 and 2026 Sentinel-2 imagery. Inspired by Fallon's NEOM field experience, the study documents a visually traceable coastal cut and two rectangular compound envelopes with annotated imagery, estimated dimensions and reproducible Python.
+A six-year construction chronology of the western coastal segment in Tabuk Province, Saudi Arabia, using actual December 2020, 2022, 2024 and 2026 Sentinel-2 imagery. Inspired by Fallon's NEOM field experience, the study documents a visibly traceable coastal cut and two rectangular compound envelopes with annotated imagery, estimated dimensions and reproducible Python.
 
 ![NEOM four-date annotated timeline](neom-the-line/outputs/neom_timeline.jpg)
 
@@ -25,17 +25,17 @@ A visual and relational data study translating the published NEOM terrestrial su
 
 ![NEOM evidence atlas](neom-evidence-atlas/NEOM_Evidence_Atlas.jpg)
 
-**What this shows:** More than 2,000 sites across 5,948 km², with stone feature examples separately labeled by study. No per-type breakdown is supplied by the project abstracts; unknown values remain unknown.
+**What this shows:** More than 2,000 sites across 5,948 km², with published independent comparative counts of 32 probable kites and at least eight possible mustatil-type structures separated from the NEOM program totals. No NEOM per-type breakdown is supplied by the project abstracts; unknown values remain unknown.
 
 ### Utah Test and Training Range | The Stone Signature
 
 [Explore the full case study](uttr-geochemistry/README.md) · [Interactive chemistry comparison (download HTML)](uttr-geochemistry/index.html)
 
-Inspired by Fallon's 2021 survey in the Great Salt Lake Desert's former Old River Bed delta. The analysis uses published aggregate XRF measurements for 203 geological specimens across seven source groups, along with reported material counts for three artifact classes. Demonstrates statistical standardization, pooled variability, pairwise comparison and transparent handling of unreported values. This is independent, AI-assisted research using published team findings.
+Inspired by Fallon's 2021 survey in the Great Salt Lake Desert's former Old River Bed delta. The analysis uses published aggregate XRF measurements for 203 geological specimens across seven source groups, along with reported material counts for three artifact classes. Demonstrates descriptive statistical standardization, exploratory comparison under an explicitly stated SD assumption, and transparent handling of unreported values. This is independent, AI-assisted research using published team findings.
 
 ![Great Salt Lake Desert source fingerprints](uttr-geochemistry/outputs/source_fingerprints.jpg)
 
-**What this shows:** Chemical fingerprints vary between stone source groups. The comparison identifies Currie Hills and Flat Hills E as the most similar pair; zirconium and strontium provide the strongest descriptive separation. This is not a classifier or a claim of laboratory work performed by Fallon.
+**What this shows:** Chemical fingerprints vary between stone source groups. Under the exploratory assumption that the publication’s unspecified ± values represent standard deviations, Currie Hills and Flat Hills E are the closest pair; zirconium and strontium provide the strongest descriptive separation. This is not a classifier or a claim of laboratory work performed by Fallon.
 
 ### Edwards Sanborn | Desert Archives
 
@@ -47,25 +47,15 @@ Inspired by Fallon's 2022 Phase III excavation with Statistical Research, Inc. T
 
 **What this shows:** The terrain panel shows the broad desert setting; the bars compare land evaluated with land leased and documented sites with sites undergoing recovery. 157 of 253 reported sites received recovery work, not necessarily destruction.
 
-### NEOM | From Detection to Defensible Records
-
-[Explore the technical QA study](neom-field-validation/README.md)
-
-Inspired by Fallon's field verification of machine-learning detections, classification of natural versus cultural targets and feedback recorded using Codifi. A reproducible Python evaluation uses explicitly synthetic, non-geographic scores and records to demonstrate classification metrics, review workload and data-quality checks. The published NEOM project-level results are presented separately; synthetic results are not actual model performance.
-
-![NEOM field-validation workflow](neom-field-validation/outputs/neom_workflow_qa.jpg)
-
-**What this shows:** The evaluation compares a simulated fixed score threshold with an idealized review policy. It illustrates how reviewing uncertain records can reduce classification misses, not measured NEOM accuracy.
-
 ### AlUla Old Town | Beneath the Souq
 
 [Explore the full case study](alula-old-town/README.md) · [Interactive street atlas (download HTML)](alula-old-town/index.html)
 
-Inspired by Fallon's 2023 archaeological monitoring of utility trenches along Old Town streets including Incense Street. She did not perform mudbrick building conservation or architectural survey. A 579 m public pedestrian route, actual Copernicus surface model and original conceptual documentation framework explore how street geometry, terrain and archaeological recording intersect in heritage conservation. Real mapped geometry is kept distinct from hypothetical monitoring scenarios.
+Inspired by Fallon's 2023 archaeological monitoring of utility trenches along Old Town streets including Incense Street. She did not perform mudbrick building conservation or architectural survey. A 579 m unnamed public pedestrian route, actual Copernicus surface model and measured digitized route geometry explore the organization of heritage documentation. The selected route is not verified as Incense Street, the official project route or actual utility alignment.
 
 ![AlUla street archaeology atlas](alula-old-town/outputs/old_town_street_atlas.jpg)
 
-**What this shows:** The public pedestrian-route map and elevation profile place heritage street monitoring in context; the workload bars use hypothetical widths. None of the shown scenarios is a surveyed trench.
+**What this shows:** The public pedestrian-route map and elevation profile place heritage street monitoring in context; the bars show lengths of the 14 digitized public route segments, not field sampling intervals or trench dimensions.
 
 ### AlUla Old Town | Time within earth mortar
 
@@ -133,9 +123,21 @@ Public Copernicus Sentinel-2 imagery of the Sanborn solar development near Mojav
 
 **What this shows:** The left and middle images show the same area on two dates. The final panel highlights pixels with a specified near-infrared decline; colored pixels are candidates for inspection, not a validated construction footprint.
 
+## Optional learning exercise | synthetic data only
+
+### NEOM | From Detection to Defensible Records
+
+[Explore the technical QA study](neom-field-validation/README.md)
+
+Inspired by Fallon's field verification of machine-learning detections, classification of natural versus cultural targets and feedback recorded using Codifi. A reproducible Python evaluation uses explicitly synthetic, non-geographic scores and records to demonstrate classification metrics, review workload and data-quality checks. The published NEOM project-level results are presented separately; synthetic results are not actual model performance.
+
+![NEOM field-validation workflow](neom-field-validation/outputs/neom_workflow_qa.jpg)
+
+**What this shows:** The evaluation compares a simulated fixed score threshold with an idealized review policy. It illustrates how reviewing uncertain records can reduce classification misses, not measured NEOM accuracy.
+
 ## Reproduce the analyses
 
-Each case study provides scripts or a notebook, public source documentation, data access instructions, test outcomes, figures, and interpretation limits. Consult its README for dependencies. The Mojave notebook embeds a fixed data snapshot; other studies use public source datasets or documented factual aggregates.
+Each case study provides scripts or a notebook, public source documentation, data access instructions, test outcomes, figures, and interpretation limits. A December 2026 quality review independently checked numerical results and visual readability, corrected ambiguously defined source statistics, and replaced illustrative workload graphics with measured public-route geometry. Consult its README for dependencies. The Mojave notebook embeds a fixed data snapshot; other studies use public source datasets or documented factual aggregates. The separate optional exercise uses synthetic data only.
 
 ```bash
 python -m pip install -r requirements.txt

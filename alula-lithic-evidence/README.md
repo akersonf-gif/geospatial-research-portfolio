@@ -3,8 +3,6 @@
 
 ![Source-based artifact evidence overview](outputs/lithic_evidence.jpg)
 
-**What this shows:** The counts show the scale of the documented survey, while the typological illustrations explain why diagnostic handaxes and flakes support earlier and later Paleolithic presence. The survey evidence led to a recommendation to avoid development.
-
 [Open the interactive artifact evidence dashboard (download HTML)](index.html) · [Evidence data](data/evidence.csv) · [Survey metrics](data/metrics.csv)
 
 Independent portfolio analysis of a published 2023 conference case study. This is not a new excavation report, artifact catalog, unreported dataset or claim of independent field discoveries. Fallon identified case-study Site 3 as matching her Local Building Materials assignment; the publication anonymizes the locations and does not independently establish the project name or her individual role. All discovery and conservation conclusions are attributed to the published Chronicle Heritage team.
@@ -13,7 +11,7 @@ Independent portfolio analysis of a published 2023 conference case study. This i
 How did a small walkover survey change a development recommendation, and which reported lithic types support the chronological inference?
 
 ### Findings
-- 2.85 km² surveyed; 60 newly recorded sites, 2 previously known, and 264 features. These are distinct counting units.
+- 2.85 km² study area; 60 newly recorded sites, 2 previously known, and 264 features. These are distinct counting units.
 - At least 22 sites related to the Paleolithic in the report. Separately, 22 sites received higher significance ratings: 6 considerable and 16 some. The publication does not provide a row-level crosswalk. Within that 22-site rating subset, 27.3% were considerable and 72.7% some. It is not a full survey-wide distribution.
 - Two Acheulean handaxes confirm an Acheulean presence; a bifacial chopper is suggestive of the Lower Paleolithic. Levallois flakes confirm a Middle Paleolithic presence. Other scatters are undated without diagnostic material. The reported minimum of six confirmed Paleolithic tools is not a breakdown by type; do not sum the typology rows to get a total.
 - The team interpreted the sand-filled basin's topography, approximate 5–15 m of silty sand, volcanic raw material and lithic evidence as a possible paleolake and landscape of prehistoric activity. This is an interpretation, not proof of lake age, volcanic crater origin or artifact age in absolute years. Evidence supports a landscape-level heritage concern beyond isolated sites. The published recommendation was to avoid development and consider an alternative location; no claim is made about the final administrative decision.
@@ -24,7 +22,7 @@ Open index.html offline in a browser. Filter evidence by confidence; select a ca
 Run `python analysis.py` and `python -m unittest discover -s tests` from the project root. Requires matplotlib. HTML and CSV inputs contain no coordinates.
 
 ### Source and attribution
-Sarah K. Doherty, Jamie Quartermaine & Jennifer Tremblay (2023), “HIA Success Story in AlUla: A Beneficial Balance,” *HIA in Archaeological Sites in KSA AlUla*, ISBN 978-9953-591-75-9, printed pp. 216–239 and discussion on pp. 240–241. [Site 3 findings, PDF page 120](https://www.researchgate.net/profile/Jose-Gallego-6/publication/382369174_Research_on_Heritage_Impact_Assessment_Proceedings_of_AlUla_International_Conference_on_Heritage_Impact_Assessment/links/6728de2e77b63d1220da5b08/Research-on-Heritage-Impact-Assessment-Proceedings-of-AlUla-International-Conference-on-Heritage-Impact-Assessment.pdf#page=120); [original published tool figures 6–9, PDF page 121](https://www.researchgate.net/profile/Jose-Gallego-6/publication/382369174_Research_on_Heritage_Impact_Assessment_Proceedings_of_AlUla_International_Conference_on_Heritage_Impact_Assessment/links/6728de2e77b63d1220da5b08/Research-on-Heritage-Impact-Assessment-Proceedings-of-AlUla-International-Conference-on-Heritage-Impact-Assessment.pdf#page=121).
+Sarah K. Doherty, Jamie Quartermaine & Jennifer Tremblay (2023), “HIA Success Story in AlUla: A Beneficial Balance,” *Research on Heritage Impact Assessment: Proceedings of the AlUla International Conference on Heritage Impact Assessment*, ISBN 978-9953-591-75-9, printed pp. 217–246. [Site 3 findings, PDF page 120](https://www.researchgate.net/profile/Jose-Gallego-6/publication/382369174_Research_on_Heritage_Impact_Assessment_Proceedings_of_AlUla_International_Conference_on_Heritage_Impact_Assessment/links/6728de2e77b63d1220da5b08/Research-on-Heritage-Impact-Assessment-Proceedings-of-AlUla-International-Conference-on-Heritage-Impact-Assessment.pdf#page=120); [original published tool figures 6–9, PDF page 121](https://www.researchgate.net/profile/Jose-Gallego-6/publication/382369174_Research_on_Heritage_Impact_Assessment_Proceedings_of_AlUla_International_Conference_on_Heritage_Impact_Assessment/links/6728de2e77b63d1220da5b08/Research-on-Heritage-Impact-Assessment-Proceedings-of-AlUla-International-Conference-on-Heritage-Impact-Assessment.pdf#page=121).
 [RCU 2023 annual report: local materials strategy](https://www.rcu.gov.sa/getmedia/b721eea8-91ad-4649-b1f0-786750166797/rcu-annual-report-2023-en-public.pdf#page=29).
 Source photographs and maps are linked only, not reproduced. Original diagrams are abstract generic typological schematics, not specimen drawings, scaled images, reconstructions or replicas. No exact site identifiers, locations or artifact measurements are included.
 
@@ -35,8 +33,6 @@ The interactive dashboard can be regenerated with `python make_dashboard.py`. No
 **Comparative finds from other Arabian sites (not AlUla Site 3).**
 
 ![Published photographs of comparative Arabian stone tools, not AlUla specimens](figures/Groucutt_2021_Comparative_Fig3.jpg)
-
-**What this shows:** These published photos provide comparative visual examples of Arabian stone tools from other sites, not the specimens Fallon’s team recorded.
 
 Image credit: Groucutt et al. (2021), Nature 597:376–380, Fig. 3, [DOI](https://doi.org/10.1038/s41586-021-03863-y), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cropped from published page to retain the original figure and its age labels, resized and encoded as JPEG. The labeled ages apply only to the comparative finds pictured, not Site 3.
 
