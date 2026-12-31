@@ -1,7 +1,7 @@
 # Geospatial Analysis Portfolio
 ### Fallon Akerson | Archaeology · GIS · Remote Sensing · Python
 
-Six public-source case studies connecting archaeological field experience to practical Earth observation, terrain analysis, coastal change and research communication.
+Seven public-source case studies connecting archaeological field experience to practical Earth observation, terrain analysis, coastal change and research communication.
 
 > **About this portfolio:** Independent, AI-assisted learning demonstrations, executed in Python and grounded in public scientific data. They are not past employer deliverables, peer-reviewed research, or claims that Fallon performed these analyses during employment. No private employer records or precise archaeological site locations are included.
 
@@ -30,6 +30,14 @@ Inspired by Fallon's 2023 utility-renewal monitoring in the historic mudbrick to
 Grounded in Fallon's 2024 construction monitoring of protective fencing and in the RCU and Chronicle public reports. A reproducible aggregate-data audit reconciles the 39 heritage assets and distinguishes reporting limitations from actual conservation outcomes, with an original visual HIA workflow.
 
 ![Project SECURE reporting audit](project-secure/figures/reporting-audit.png)
+
+### Chollas Creek | Where the Creek Meets the City
+
+[Explore the case study](chollas-creek/README.md) · [Download native QGIS project](chollas-creek/Chollas_Creek_QGIS_Project.zip)
+
+An urban environmental GIS study inspired by Fallon's 2026 construction monitoring experience near Federal Boulevard. Real USGS terrain, legacy NLCD imperviousness data, and public drainage geometry underpin three proximity zones and terrain transects. About 63% of the nearest zone is estimated to be impervious in the 2021 legacy product; differences from 2001 are small. Includes 11 validated editable layers and an A3 analytical atlas. Not a hydraulic model, project boundary or restoration outcome assessment.
+
+![Chollas Creek analytical atlas](chollas-creek/Chollas_Creek_Atlas.png)
 
 ## Regional landscape and terrain studies
 
