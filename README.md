@@ -1,7 +1,7 @@
 # Geospatial Analysis Portfolio
 ### Fallon Akerson | Archaeology · GIS · Remote Sensing · Python
 
-Eleven independent case studies connecting archaeological field experience to practical Earth observation, terrain analysis, heritage conservation and research communication.
+Twelve independent case studies connecting archaeological field experience to practical Earth observation, terrain analysis, heritage conservation and research communication.
 
 > **About this portfolio:** Independent, AI-assisted learning demonstrations, executed in Python and grounded in public scientific data. They are not past employer deliverables, peer-reviewed research, or claims that Fallon performed these analyses during employment. No private employer records or precise archaeological site locations are included.
 
@@ -26,6 +26,16 @@ A visual and relational data study translating the published NEOM terrestrial su
 ![NEOM evidence atlas](neom-evidence-atlas/NEOM_Evidence_Atlas.jpg)
 
 **What this shows:** More than 2,000 sites across 5,948 km², with stone feature examples separately labeled by study. No per-type breakdown is supplied by the project abstracts; unknown values remain unknown.
+
+### Utah Test and Training Range | The Stone Signature
+
+[Explore the full case study](uttr-geochemistry/README.md) · [Interactive chemistry comparison (download HTML)](uttr-geochemistry/index.html)
+
+Inspired by Fallon's 2021 survey in the Great Salt Lake Desert's former Old River Bed delta. The analysis uses published aggregate XRF measurements for 203 geological specimens across seven source groups, along with reported material counts for three artifact classes. Demonstrates statistical standardization, pooled variability, pairwise comparison and transparent handling of unreported values. This is independent, AI-assisted research using published team findings.
+
+![Great Salt Lake Desert source fingerprints](uttr-geochemistry/outputs/source_fingerprints.jpg)
+
+**What this shows:** Chemical fingerprints vary between stone source groups. The comparison identifies Currie Hills and Flat Hills E as the most similar pair; zirconium and strontium provide the strongest descriptive separation. This is not a classifier or a claim of laboratory work performed by Fallon.
 
 ### Edwards Sanborn | Desert Archives
 

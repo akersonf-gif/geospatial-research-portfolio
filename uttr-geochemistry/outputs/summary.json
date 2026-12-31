@@ -1,0 +1,46 @@
+{
+  "source_sample_n": 203,
+  "source_groups": 7,
+  "elements": [
+    "Fe",
+    "Rb",
+    "Sr",
+    "Y",
+    "Zr",
+    "Nb"
+  ],
+  "artifact_class_percentages": [
+    {
+      "artifact_class": "Formed flake tools",
+      "total": "74",
+      "FGV": 68.9,
+      "obsidian": 10.8,
+      "CCS": null,
+      "remainder_unspecified": 20.3
+    },
+    {
+      "artifact_class": "Crescents",
+      "total": "12",
+      "FGV": 0.0,
+      "obsidian": 41.7,
+      "CCS": null,
+      "remainder_unspecified": 58.3
+    },
+    {
+      "artifact_class": "Haskett points",
+      "total": "9",
+      "FGV": 11.1,
+      "obsidian": 77.8,
+      "CCS": 11.1,
+      "remainder_unspecified": 0.0
+    }
+  ],
+  "currie_hills_flat_hills_e": {
+    "Fe": 0.3106,
+    "Rb": 0.1938,
+    "Sr": 1.2119,
+    "Y": 0.25,
+    "Zr": 1.7587,
+    "Nb": 0.0
+  }
+}

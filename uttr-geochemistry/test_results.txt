@@ -1,0 +1,6 @@
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.016s
+
+OK
+Dashboard pair picker: 7 options, initial closest pair 0.89, identical pair 0.00, comparison 4.64; six elemental rows verified.
