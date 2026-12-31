@@ -1,0 +1,34 @@
+sample,lab,unit,zone,context,material,range_index,start_ce,end_ce,end_label,published_probability_pct
+MS_AU_10(B)_CH01,Beta-642311,54,north,standing wall,charcoal,1,1474,1638,1638,95.4
+MS_AU_10(A)_VF01,Beta-657599,54,north,standing wall,vegetable fiber,1,1800,1908,1908,68.6
+MS_AU_10(A)_VF01,Beta-657599,54,north,standing wall,vegetable fiber,2,1682,1738,1738,25.7
+MS_AU_10(A)_VF01,Beta-657599,54,north,standing wall,vegetable fiber,3,1754,1762,1762,1.2
+MS_AU_27(A)_CH02,Beta-642312,74,north,standing wall,charcoal,1,1618,1670,1670,45.3
+MS_AU_27(A)_CH02,Beta-642312,74,north,standing wall,charcoal,2,1508,1594,1594,42.7
+MS_AU_27(A)_CH02,Beta-642312,74,north,standing wall,charcoal,3,1780,1798,1798,7.0
+MS_AU_27(A)_CH02,Beta-642312,74,north,standing wall,charcoal,4,1946,,post-1950,0.4
+MS_AU_27(A)_VF02,Beta-657600,74,north,standing wall,vegetable fiber,1,1810,1918,1918,67.8
+MS_AU_27(A)_VF02,Beta-657600,74,north,standing wall,vegetable fiber,2,1694,1726,1726,27.6
+MS_AU_34(A)_CH03,Beta-642313,386,south,underground wall,charcoal,1,1618,1670,1670,45.3
+MS_AU_34(A)_CH03,Beta-642313,386,south,underground wall,charcoal,2,1508,1594,1594,42.7
+MS_AU_34(A)_CH03,Beta-642313,386,south,underground wall,charcoal,3,1780,1798,1798,7.0
+MS_AU_34(A)_CH03,Beta-642313,386,south,underground wall,charcoal,4,1946,,post-1950,0.4
+MS_AU_34(B)_CH04,Beta-642314,386,south,underground wall,charcoal,1,1480,1640,1640,95.4
+MS_AU_35(A)_VF03,Beta-642315,687,south,underground wall,vegetable fiber,1,1620,1674,1674,51.5
+MS_AU_35(A)_VF03,Beta-642315,687,south,underground wall,vegetable fiber,2,1516,1590,1590,28.7
+MS_AU_35(A)_VF03,Beta-642315,687,south,underground wall,vegetable fiber,3,1766,1800,1800,13.6
+MS_AU_35(A)_VF03,Beta-642315,687,south,underground wall,vegetable fiber,4,1942,,post-1950,1.6
+MS_AU_35(B)_CH05,Beta-642316,687,south,underground wall,charcoal,1,1620,1674,1674,51.5
+MS_AU_35(B)_CH05,Beta-642316,687,south,underground wall,charcoal,2,1516,1590,1590,28.7
+MS_AU_35(B)_CH05,Beta-642316,687,south,underground wall,charcoal,3,1766,1800,1800,13.6
+MS_AU_35(B)_CH05,Beta-642316,687,south,underground wall,charcoal,4,1942,,post-1950,1.6
+CH_AU_36_CH06,Beta-657601,687,south,soil from archaeological excavation,charcoal,1,1720,1815,1815,46.0
+CH_AU_36_CH06,Beta-657601,687,south,soil from archaeological excavation,charcoal,2,1907,,post-1950,19.5
+CH_AU_36_CH06,Beta-657601,687,south,soil from archaeological excavation,charcoal,3,1660,1700,1700,17.4
+CH_AU_36_CH06,Beta-657601,687,south,soil from archaeological excavation,charcoal,4,1832,1890,1890,12.5
+MS_AU_40_CH07,Beta-642317,670,south,underground wall,charcoal,1,1540,1634,1634,49.9
+MS_AU_40_CH07,Beta-642317,670,south,underground wall,charcoal,2,1456,1529,1529,45.5
+MS_AU_50_CH10,Beta-657604,408,south,underground wall,charcoal,1,1620,1674,1674,51.5
+MS_AU_50_CH10,Beta-657604,408,south,underground wall,charcoal,2,1516,1590,1590,28.7
+MS_AU_50_CH10,Beta-657604,408,south,underground wall,charcoal,3,1766,1800,1800,13.6
+MS_AU_50_CH10,Beta-657604,408,south,underground wall,charcoal,4,1941,,post-1950,1.6

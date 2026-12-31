@@ -1,0 +1,58 @@
+{
+  "sample_count": 11,
+  "unit_count": 6,
+  "range_count": 33,
+  "open_ended_ranges": 6,
+  "material_counts": {
+    "charcoal": 8,
+    "vegetable fiber": 3
+  },
+  "zone_counts": {
+    "north": 4,
+    "south": 7
+  },
+  "context_counts": {
+    "standing wall": 4,
+    "underground wall": 6,
+    "soil from archaeological excavation": 1
+  },
+  "published_probability_sums_pct": {
+    "MS_AU_10(B)_CH01": 95.4,
+    "MS_AU_10(A)_VF01": 95.5,
+    "MS_AU_27(A)_CH02": 95.4,
+    "MS_AU_27(A)_VF02": 95.4,
+    "MS_AU_34(A)_CH03": 95.4,
+    "MS_AU_34(B)_CH04": 95.4,
+    "MS_AU_35(A)_VF03": 95.4,
+    "MS_AU_35(B)_CH05": 95.4,
+    "CH_AU_36_CH06": 95.4,
+    "MS_AU_40_CH07": 95.4,
+    "MS_AU_50_CH10": 95.4
+  },
+  "paired_material_checks": [
+    {
+      "unit": 54,
+      "charcoal": "MS_AU_10(B)_CH01",
+      "fiber": "MS_AU_10(A)_VF01",
+      "any_reported_interval_overlap": false,
+      "identical_reported_ranges": false,
+      "context": "same standing-wall mortar context"
+    },
+    {
+      "unit": 74,
+      "charcoal": "MS_AU_27(A)_CH02",
+      "fiber": "MS_AU_27(A)_VF02",
+      "any_reported_interval_overlap": false,
+      "identical_reported_ranges": false,
+      "context": "same standing-wall mortar context"
+    },
+    {
+      "unit": 687,
+      "charcoal": "MS_AU_35(B)_CH05",
+      "fiber": "MS_AU_35(A)_VF03",
+      "any_reported_interval_overlap": true,
+      "identical_reported_ranges": true,
+      "context": "separate excavated wall mortars"
+    }
+  ]
+}

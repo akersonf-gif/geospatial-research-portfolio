@@ -1,0 +1,13 @@
+test_conventional_values_preserved (test_analysis.TestStudy.test_conventional_values_preserved) ... ok
+test_counts (test_analysis.TestStudy.test_counts) ... ok
+test_open_ends (test_analysis.TestStudy.test_open_ends) ... ok
+test_pairs (test_analysis.TestStudy.test_pairs) ... ok
+test_rounding (test_analysis.TestStudy.test_rounding) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK
+
+PASS: Viewer embedded data (11 rows, 33 ranges), JavaScript syntax.
+PASS: viewer initial rows, filter combinations, empty state, reset, open-ended marks.

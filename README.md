@@ -1,7 +1,7 @@
 # Geospatial Analysis Portfolio
 ### Fallon Akerson | Archaeology · GIS · Remote Sensing · Python
 
-Seven public-source case studies connecting archaeological field experience to practical Earth observation, terrain analysis, coastal change and research communication.
+Eight public-source case studies connecting archaeological field experience to practical Earth observation, terrain analysis, coastal change and research communication.
 
 > **About this portfolio:** Independent, AI-assisted learning demonstrations, executed in Python and grounded in public scientific data. They are not past employer deliverables, peer-reviewed research, or claims that Fallon performed these analyses during employment. No private employer records or precise archaeological site locations are included.
 
@@ -19,9 +19,17 @@ A six-year construction chronology of the western coastal segment in Tabuk Provi
 
 [Explore the full case study](alula-old-town/README.md) · [Interactive street atlas (download HTML)](alula-old-town/index.html)
 
-Inspired by Fallon's 2023 utility-renewal monitoring in the historic mudbrick town. A 579 m public pedestrian route, actual Copernicus surface model and original conceptual documentation framework explore how street geometry, terrain and archaeological recording intersect in heritage conservation. Real mapped geometry is kept distinct from hypothetical monitoring scenarios.
+Inspired by Fallon's 2023 archaeological monitoring of utility trenches along Old Town streets including Incense Street. She did not perform mudbrick building conservation or architectural survey. A 579 m public pedestrian route, actual Copernicus surface model and original conceptual documentation framework explore how street geometry, terrain and archaeological recording intersect in heritage conservation. Real mapped geometry is kept distinct from hypothetical monitoring scenarios.
 
 ![AlUla street archaeology atlas](alula-old-town/outputs/old_town_street_atlas.jpg)
+
+### AlUla Old Town | Time within earth mortar
+
+[Explore the independent case study](alula-mudbrick-chronology/README.md) · [Interactive chronology (download HTML)](alula-mudbrick-chronology/index.html)
+
+Using published laboratory radiocarbon data from 11 samples across six building units, this independent Python analysis compares 33 reported calendar intervals and paired charcoal/fiber results, with transparent source QA. No architectural fieldwork or original laboratory analysis is attributed to Fallon.
+
+![AlUla mortar chronology](alula-mudbrick-chronology/outputs/mortar_chronology.jpg)
 
 ### AlUla Project SECURE | Protecting heritage without losing context
 

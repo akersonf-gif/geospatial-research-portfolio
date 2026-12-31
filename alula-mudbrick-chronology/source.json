@@ -1,0 +1,13 @@
+{
+  "citation": "Gilento, P., Pesce, G., Vernet, A. and Pesce, C. (2024). Development of an Interdisciplinary Approach to the Radiocarbon Dating of Earth Mortars from Alula Old Town (Saudi Arabia). Integration of Building Archaeology, Mortar Analysis and Radiocarbon Dating. Radiocarbon 66(3), 464–484.",
+  "doi": "https://doi.org/10.1017/RDC.2024.59",
+  "article": "https://www.cambridge.org/core/journals/radiocarbon/article/development-of-an-interdisciplinary-approach-to-the-radiocarbon-dating-of-earth-mortars-from-alula-old-town-saudi-arabia-integration-of-building-archaeology-mortar-analysis-and-radiocarbon-dating/4D99BDB9E7CDE81EE591CD82FFB85A01",
+  "table3": "https://static.cambridge.org/binary/version/id/urn:cambridge.org:id:binary:20241017031830103-0083:S0033822224000596:S0033822224000596_tab3.png?pub-status=live",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "data_provenance": "Published Table 3 numerical data, IDs and material classifications; zone and broad context normalized from article's unit descriptions. Adapted into CSV by the portfolio. Open-ended post-1950 bounds are preserved. No exact spatial coordinates or third-party images copied.",
+  "calibration": "IntCal20 / BetaCal 4.20 (as reported in article); published 2-sigma ranges, not recalibrated or converted to uniform probability.",
+  "known_source_discrepancies": [
+    "Published Table 3 identifies 8 charcoal and 3 vegetable fiber samples; running methods text says 7 and 4. This analysis uses Table 3 and reports the discrepancy.",
+    "U386 running discussion reverses the numerical BP sample assignments relative to Table 3. This analysis preserves Table 3 numbers and does not assign wall orientation or construction sequence."
+  ]
+}

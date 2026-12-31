@@ -1,0 +1,12 @@
+sample,lab,unit,zone,context,material,d13C_permil,ageBP,errorBP,calibrated_2sigma_ranges
+MS_AU_10(B)_CH01,Beta-642311,54,north,standing wall,charcoal,-24.8,340,30,1474-1638:95.4
+MS_AU_10(A)_VF01,Beta-657599,54,north,standing wall,vegetable fiber,-12.4,110,30,1800-1908:68.6;1682-1738:25.7;1754-1762:1.2
+MS_AU_27(A)_CH02,Beta-642312,74,north,standing wall,charcoal,-22.9,270,30,1618-1670:45.3;1508-1594:42.7;1780-1798:7;1946-post1950:0.4
+MS_AU_27(A)_VF02,Beta-657600,74,north,standing wall,vegetable fiber,-23.2,50,30,1810-1918:67.8;1694-1726:27.6
+MS_AU_34(A)_CH03,Beta-642313,386,south,underground wall,charcoal,-26.2,270,30,1618-1670:45.3;1508-1594:42.7;1780-1798:7;1946-post1950:0.4
+MS_AU_34(B)_CH04,Beta-642314,386,south,underground wall,charcoal,-26.1,330,30,1480-1640:95.4
+MS_AU_35(A)_VF03,Beta-642315,687,south,underground wall,vegetable fiber,-24.4,260,30,1620-1674:51.5;1516-1590:28.7;1766-1800:13.6;1942-post1950:1.6
+MS_AU_35(B)_CH05,Beta-642316,687,south,underground wall,charcoal,-20.1,260,30,1620-1674:51.5;1516-1590:28.7;1766-1800:13.6;1942-post1950:1.6
+CH_AU_36_CH06,Beta-657601,687,south,soil from archaeological excavation,charcoal,-22.7,170,30,1720-1815:46;1907-post1950:19.5;1660-1700:17.4;1832-1890:12.5
+MS_AU_40_CH07,Beta-642317,670,south,underground wall,charcoal,-11.4,360,30,1540-1634:49.9;1456-1529:45.5
+MS_AU_50_CH10,Beta-657604,408,south,underground wall,charcoal,-22.1,260,30,1620-1674:51.5;1516-1590:28.7;1766-1800:13.6;1941-post1950:1.6
