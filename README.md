@@ -1,7 +1,7 @@
 # Geospatial Analysis Portfolio
 ### Fallon Akerson | Archaeology · GIS · Remote Sensing · Python
 
-Applied geospatial learning projects informed by field experience in archaeological survey, construction monitoring and digital documentation. These four reproducible notebooks use real public scientific datasets to practice quality assurance, remote sensing, spatial analysis and research communication.
+Applied geospatial learning projects informed by field experience in archaeological survey, construction monitoring and digital documentation. These three reproducible notebooks use real public scientific datasets to practice quality assurance, remote sensing, spatial analysis and research communication.
 
 > **About this portfolio:** The notebooks were developed with AI assistance as learning demonstrations and successfully executed in Python. They are not past employer deliverables, independent professional production code, or claims that Fallon performed these analyses during employment. No private employer records or precise archaeological site locations are included.
 
@@ -37,19 +37,9 @@ Seven years of public USGS earthquake catalog records are validated and visualiz
 
 ![USGS regional earthquake event map and monthly/annual counts](usgs_socal_seismicity.png)
 
-### 04 | AlUla Old Town: archaeological landscape change
-
-[Open the notebook](07_alula_landscape_change.ipynb) · [Source metadata](alula_source.json) · [Interactive swipe (download HTML and open locally)](alula_swipe.html) · [Change screening table](outputs/alula_change_screening.csv)
-
-A retrospective, AI-assisted case study inspired by Fallon's 2024 work on the Inclined Retaining Wall project. Real Sentinel-2B acquisitions (October 2022, 2024 and 2025) compare the publicly documented Old Town neighborhood across the project period. A separate Esri Wayback reference identifies submeter acquisitions before and after her assignment.
-
-**Result:** 38,860 of 40,000 pixels (97.15%) pass all-date quality checks; 2,673 pixels exceed an exploratory absolute NIR reflectance change threshold of 0.08 between 2022 and 2025. These are landscape-scale candidates, not an archaeological footprint or evidence of excavation-related change.
-
-![AlUla Old Town satellite observations and change panels](alula_landscape_change.png)
-
 ## Reproduce the examples
 
-Each notebook embeds or includes its fixed data snapshot and source checksums; no account or API key is needed. Run it in Jupyter, Google Colab or another Python notebook environment.
+Each notebook embeds its fixed data snapshot and source checksums; no account or API key is needed. Run it in Jupyter, Google Colab or another Python notebook environment.
 
 ```bash
 python -m pip install -r requirements.txt
@@ -60,7 +50,7 @@ Generated charts, summary tables and review files go into an `outputs/` folder. 
 
 ## Source attribution and licensing
 
-- **Sentinel-2:** Contains modified Copernicus Sentinel data (2022, 2024, 2025 and 2026), via the [Element 84 Earth Search catalog](https://earth-search.aws.element84.com/v1). [Sentinel data access and terms](https://sentinels.copernicus.eu/sentinel-data-access). Public project context: [Sanborn 2.0 environmental record](https://ceqanet.lci.ca.gov/2019060259/19).
+- **Sentinel-2:** Contains modified Copernicus Sentinel data (2024 and 2026), via the [Element 84 Earth Search catalog](https://earth-search.aws.element84.com/v1). [Sentinel data access and terms](https://sentinels.copernicus.eu/sentinel-data-access). Public project context: [Sanborn 2.0 environmental record](https://ceqanet.lci.ca.gov/2019060259/19).
 - **WASAP:** Loy, Michael; Argyraki, Katerina; Christofilopoulou, Anastasia; Delli, Georgia; Evans, Matthew; Huy, Sabine; Katevaini, Alexandra; Mac Sweeney, Naoíse; Mokrisova, Jana; Regazzoni, Enrico; Vassiliou, Anastasia (2025). [Archaeological field survey data from the West Area of Samos Archaeological Project (WASAP), 2021–2024](https://doi.org/10.5281/zenodo.14929961). Zenodo. [Methods paper](https://doi.org/10.5334/joad.156). Original and adapted WASAP data, notebook 05, and its derived chart are licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The adaptation omits location and personal fields, pseudonymizes grouping IDs, shuffles rows and derives review indicators.
 - **USGS:** [Earthquake Catalog FDSN API](https://earthquake.usgs.gov/fdsnws/event/1/); [Ridgecrest sequence context](https://www.usgs.gov/news/featured-story/five-years-after-ridgecrest-earthquake-sequence). Public catalog records may be revised over time; exact query and fixed snapshot provenance are saved.
 
