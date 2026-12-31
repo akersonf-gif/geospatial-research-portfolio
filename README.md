@@ -105,7 +105,7 @@ An urban environmental GIS study inspired by Fallon's 2026 construction monitori
 
 [Explore the full case study](lake-gilbert/README.md) · [Interactive water-level explorer (download HTML)](lake-gilbert/index.html) · [Source metadata](lake-gilbert/source.json)
 
-Inspired by three University of Utah field seasons in Grass Valley, Nevada. A real USGS 3DEP elevation surface and literature-constrained water levels support connected paleolake modeling, 3D terrain, hypsometry, storage sensitivity and a regional cross-section. The modeled highstand is approximately 409 km²; the recessional scenario is 215 km². These are modern-terrain scenarios, not surveyed prehistoric shorelines.
+Inspired by two University of Utah excavation seasons in Grass Valley, Nevada (June–July 2018 and July 2019). A real USGS 3DEP elevation surface and literature-constrained water levels support connected paleolake modeling, 3D terrain, hypsometry, storage sensitivity and a regional cross-section. The modeled highstand is approximately 409 km²; the recessional scenario is 215 km². These are modern-terrain scenarios, not surveyed prehistoric shorelines.
 
 ![Lake Gilbert modeled water-level scenarios](lake-gilbert/outputs/lake_gilbert_maps.jpg)
 
