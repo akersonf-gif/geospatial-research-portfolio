@@ -10,6 +10,10 @@ The project context is documented by the Royal Commission for AlUla contractor's
 
 **Research question:** How can public spatial data support a transparent, organized archaeological documentation framework for heritage-street utility renewal, without disclosing actual trench or utility routes?
 
+## Editable QGIS map
+
+[Download the native QGIS project ZIP](AlUla_Old_Town_QGIS_Project.zip). It contains a portable .qgz project, GeoPackage, terrain and hillshade rasters, original print layout, PDF/PNG map, build script and instructions. The project was opened from a separate directory in QGIS 3.40.6; all six layers and the print layout were verified. Extract the entire archive before opening.
+
 ## The street as a record
 
 [Interactive street atlas (download HTML and open locally)](index.html)
