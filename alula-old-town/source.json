@@ -1,0 +1,24 @@
+{
+  "osm_source": "https://api.openstreetmap.org/api/0.6/map?bbox=37.9122,26.6215,37.9163,26.6302",
+  "osm_sha256": "289a0337166754435e67eb0a719567a159d82999ba8e8f6d871e6bbc19894569",
+  "dem_source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N26_00_E037_00_DEM/Copernicus_DSM_COG_10_N26_00_E037_00_DEM.tif",
+  "dem_sha256": "fa6ee92284d580e413bdd0aefa75df5ed7c5751c3884e535acdb2e008a9a1b8f",
+  "dem_geo_transform": [
+    390987.8399630055,
+    30.0,
+    0.0,
+    2946680.7550119767,
+    0.0,
+    -30.0
+  ],
+  "dem_size": [
+    67,
+    81
+  ],
+  "dem_crs": "EPSG:32637, horizontal; Copernicus GLO-30 DSM nominal 30m vertical EGM2008",
+  "project_source": "https://imoteparchitects.com/projects/old-town/",
+  "chronicle_context": "https://www.chronicleheritage.com/2023/10/18/unearthing-history-chronicle-heritages-participation-in-the-inaugural-alula-world-archaeology-summit-2023/",
+  "retrieved": "2026-12-31",
+  "source_scope": "Public main pedestrian path, mapped in OSM; not a surveyed utility alignment, archaeological trench map, or verified AMSY project boundary.",
+  "derived_geometry_sha256": "2c2cf56f35b8843d9414e0bdc878fd63c82f13504e919f4ff90a64ffb60bca35"
+}

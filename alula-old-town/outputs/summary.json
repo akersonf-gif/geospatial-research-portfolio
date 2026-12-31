@@ -1,0 +1,14 @@
+{
+  "mapped_path_length_m": 578.57,
+  "published_wider_program_extent_m_approx": 700,
+  "path_vertices": 15,
+  "surface_context_elevation_min_m": 706.9,
+  "surface_context_elevation_max_m": 713.4,
+  "hypothetical_100m_documentation_bins": 6,
+  "assumed_width_scenarios_m": [
+    0.5,
+    1.0,
+    1.5,
+    2.0
+  ]
+}

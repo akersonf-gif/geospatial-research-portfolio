@@ -1,7 +1,7 @@
 # Geospatial Analysis Portfolio
 ### Fallon Akerson | Archaeology · GIS · Remote Sensing · Python
 
-Four real-data case studies connecting archaeological field experience to practical Earth observation, terrain analysis, coastal change and research communication.
+Six public-source case studies connecting archaeological field experience to practical Earth observation, terrain analysis, coastal change and research communication.
 
 > **About this portfolio:** Independent, AI-assisted learning demonstrations, executed in Python and grounded in public scientific data. They are not past employer deliverables, peer-reviewed research, or claims that Fallon performed these analyses during employment. No private employer records or precise archaeological site locations are included.
 
@@ -12,6 +12,24 @@ Four real-data case studies connecting archaeological field experience to practi
 A six-year construction chronology of the western coastal segment in Tabuk Province, Saudi Arabia, using actual December 2020, 2022, 2024 and 2026 Sentinel-2 imagery. Inspired by Fallon's NEOM field experience, the study documents a visually traceable coastal cut and two rectangular compound envelopes with annotated imagery, estimated dimensions and reproducible Python.
 
 ![NEOM four-date annotated timeline](neom-the-line/outputs/neom_timeline.jpg)
+
+## Archaeological monitoring and heritage conservation
+
+### AlUla Old Town | Beneath the Souq
+
+[Explore the full case study](alula-old-town/README.md) · [Interactive street atlas (download HTML)](alula-old-town/index.html)
+
+Inspired by Fallon's 2023 utility-renewal monitoring in the historic mudbrick town. A 579 m public pedestrian route, actual Copernicus surface model and original conceptual documentation framework explore how street geometry, terrain and archaeological recording intersect in heritage conservation. Real mapped geometry is kept distinct from hypothetical monitoring scenarios.
+
+![AlUla street archaeology atlas](alula-old-town/outputs/old_town_street_atlas.jpg)
+
+### AlUla Project SECURE | Protecting heritage without losing context
+
+[Explore the full case study](project-secure/README.md) · [Public reporting audit](project-secure/outputs/audit.json)
+
+Grounded in Fallon's 2024 construction monitoring of protective fencing and in the RCU and Chronicle public reports. A reproducible aggregate-data audit reconciles the 39 heritage assets and distinguishes reporting limitations from actual conservation outcomes, with an original visual HIA workflow.
+
+![Project SECURE reporting audit](project-secure/figures/reporting-audit.png)
 
 ## Regional landscape and terrain studies
 
@@ -43,7 +61,7 @@ Public Copernicus Sentinel-2 imagery of the Sanborn solar development near Mojav
 
 ## Reproduce the analyses
 
-Each case study provides scripts or a notebook, acquisition metadata, data access instructions, test outcomes, figures, and interpretation limits. Consult its README for dependencies. The Mojave notebook embeds a fixed data snapshot; the other studies retrieve original public elevation or satellite data.
+Each case study provides scripts or a notebook, public source documentation, data access instructions, test outcomes, figures, and interpretation limits. Consult its README for dependencies. The Mojave notebook embeds a fixed data snapshot; other studies use public source datasets or documented factual aggregates.
 
 ```bash
 python -m pip install -r requirements.txt
@@ -53,6 +71,8 @@ python run_checks.py  # Mojave notebook smoke test
 ## Data and attribution
 
 - **Copernicus Sentinel-2:** Modified Copernicus Sentinel data via [Element 84 Earth Search](https://earth-search.aws.element84.com/v1); see individual study attribution.
+- **OpenStreetMap and Copernicus GLO-30:** Public road geometry and surface elevation for AlUla Old Town; see its source and ODbL attribution.
+- **RCU and Chronicle Heritage:** Public Project SECURE factual aggregate counts and assessment context, with original analysis and figures.
 - **USGS 3DEP:** [National Map elevation service](https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer), Lake Gilbert terrain.
 - **NOAA / USACE:** [Digital Coast LiDAR archive](https://registry.opendata.aws/noaa-coastal-lidar/), Fire Island coastal elevation; individual source agencies credited in the case study.
 - Sources for project history, scientific reference levels and limitations appear in each study's README.

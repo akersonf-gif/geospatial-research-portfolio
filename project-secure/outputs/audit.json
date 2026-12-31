@@ -1,0 +1,26 @@
+{
+  "program_total": 39,
+  "phase_reconciliation": "pass",
+  "rcu_total_agrees": true,
+  "phases": {
+    "1": {
+      "reported": 22,
+      "category_listed": 22,
+      "unallocated_in_public_summary": 0,
+      "category_coverage_pct": 100.0
+    },
+    "2": {
+      "reported": 17,
+      "category_listed": 10,
+      "unallocated_in_public_summary": 7,
+      "category_coverage_pct": 58.82
+    }
+  },
+  "category_listed_total": 32,
+  "unallocated_total": 7,
+  "category_coverage_pct": 82.05,
+  "rcu_initial_phase_1_reference": 24,
+  "chronicle_phase_1_reporting": 22,
+  "phase_1_reference_difference": 2,
+  "interpretation": "Coverage describes public reporting, not implementation completeness. Planning versus reported scope is not reconciled without primary change-control documentation."
+}
