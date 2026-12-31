@@ -1,0 +1,52 @@
+{
+  "seed": 1729,
+  "samples": 240,
+  "reference_positive": 66,
+  "fixed_threshold": 0.5,
+  "baseline": {
+    "tp": 53,
+    "fp": 13,
+    "tn": 161,
+    "fn": 13,
+    "precision": 0.803030303030303,
+    "recall": 0.803030303030303,
+    "f1": 0.803030303030303,
+    "specificity": 0.9252873563218391
+  },
+  "review_policy": {
+    "low": 0.35,
+    "high": 0.65,
+    "review_count": 74,
+    "review_fraction": 0.30833333333333335,
+    "tp": 63,
+    "fp": 4,
+    "tn": 170,
+    "fn": 3,
+    "precision": 0.9402985074626866,
+    "recall": 0.9545454545454546,
+    "f1": 0.9473684210526316,
+    "specificity": 0.9770114942528736
+  },
+  "qa": {
+    "records": 36,
+    "held_records": 8,
+    "flag_count": 8,
+    "issue_counts": {
+      "MISSING_EVIDENCE_REF": 1,
+      "UNRESOLVED_REVIEW": 1,
+      "MISSING_REVIEWER_ID": 1,
+      "UNKNOWN_CANDIDATE": 1,
+      "SCHEMA_VERSION_MISMATCH": 1,
+      "DUPLICATE_RECORD_ID": 2,
+      "REFERENCE_DISAGREEMENT": 1
+    }
+  },
+  "published_context": {
+    "survey_km2": 5948,
+    "recorded_sites_minimum_exclusive": 2000,
+    "model_count": 5,
+    "relative_detection_low": 2.47,
+    "relative_detection_high": 2.96
+  },
+  "warning": "Benchmark is synthetic. Human review is simulated using reference labels; performance is an optimistic bound, not a forecast or NEOM result."
+}

@@ -1,7 +1,7 @@
 # Geospatial Analysis Portfolio
 ### Fallon Akerson | Archaeology · GIS · Remote Sensing · Python
 
-Eight public-source case studies connecting archaeological field experience to practical Earth observation, terrain analysis, heritage conservation and research communication.
+Ten independent case studies connecting archaeological field experience to practical Earth observation, terrain analysis, heritage conservation and research communication.
 
 > **About this portfolio:** Independent, AI-assisted learning demonstrations, executed in Python and grounded in public scientific data. They are not past employer deliverables, peer-reviewed research, or claims that Fallon performed these analyses during employment. No private employer records or precise archaeological site locations are included.
 
@@ -14,6 +14,22 @@ A six-year construction chronology of the western coastal segment in Tabuk Provi
 ![NEOM four-date annotated timeline](neom-the-line/outputs/neom_timeline.jpg)
 
 ## Archaeological monitoring and heritage conservation
+
+### Edwards Sanborn | Desert Archives
+
+[Explore the GIS case study](edwards-sanborn/README.md) · [Download native QGIS project](edwards-sanborn/Desert_Archives_QGIS_Project.zip)
+
+Inspired by Fallon's 2022 Phase III excavation with Statistical Research, Inc. The official DoD report documents 253 sites and data recovery at 157. Real USGS terrain, slope and relief layers, an aggregate evidence audit and original atlas illustrate the relationship between large-scale renewable development and heritage protection, without site locations.
+
+![Edwards Sanborn archaeology atlas](edwards-sanborn/Desert_Archives_Atlas.jpg)
+
+### NEOM | From Detection to Defensible Records
+
+[Explore the technical QA study](neom-field-validation/README.md)
+
+Inspired by Fallon's field verification of machine-learning detections, classification of natural versus cultural targets and feedback recorded using Codifi. A reproducible Python evaluation uses explicitly synthetic, non-geographic scores and records to demonstrate classification metrics, review workload and data-quality checks. The published NEOM project-level results are presented separately; synthetic results are not actual model performance.
+
+![NEOM field-validation workflow](neom-field-validation/outputs/neom_workflow_qa.jpg)
 
 ### AlUla Old Town | Beneath the Souq
 

@@ -1,0 +1,6 @@
+{
+ "dem": {"provider":"USGS 3DEP National Map Elevation ImageServer","url":"https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-118.45,34.55,-117.65,35.03&bboxSR=4326&imageSR=26911&size=650,480&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image","crs":"EPSG:26911","purpose":"Broad regional terrain context only; intentionally no project delineation or resource locations.","retrieved":"2026-12-31"},
+ "archaeology":{"title":"Solar Enhanced Use Lease Project at Edwards Air Force Base","author":"Cultural Resources Program, 412 CEG/CEVA","publication":"DoD Cultural Resources Update, Summer 2023, pp. 2–3","url":"https://www.fedcenter.gov/admin/itemattachment.cfm?attachmentid=1247"},
+ "outreach":{"title":"Edwards Story Map","author":"Statistical Research Inc.","year":2025,"url":"https://storymaps.arcgis.com/stories/9d15b2b616f049e0b3eddcf96ee7d9e3"},
+ "context":{"title":"Edwards Air Force Base Solar Project Public Outreach","publication":"SRI proposal to City of Ste. Genevieve, 2025, p. 8","url":"https://suntimesnews.com/wp-content/uploads/2025/11/SG-Agenda-Packet_3.pdf#page=5"}
+}

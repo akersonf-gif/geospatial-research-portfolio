@@ -1,0 +1,11 @@
+test_clean (test_evaluate.TestWorkflow.test_clean) ... ok
+test_confusion_accounting (test_evaluate.TestWorkflow.test_confusion_accounting) ... ok
+test_qa (test_evaluate.TestWorkflow.test_qa) ... ok
+test_repeatability (test_evaluate.TestWorkflow.test_repeatability) ... ok
+test_review_policy (test_evaluate.TestWorkflow.test_review_policy) ... ok
+test_threshold_monotonicity (test_evaluate.TestWorkflow.test_threshold_monotonicity) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.005s
+
+OK

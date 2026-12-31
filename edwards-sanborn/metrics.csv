@@ -1,0 +1,9 @@
+metric,value,unit,scope,source
+sites_initial_eligible,151,sites,Eligible or contributing prehistoric sites (not all resource categories),DoD 2023 pp2-3
+sites_new,102,sites,Additional sites reported during investigations,DoD 2023 p3
+sites_total,253,sites,Reported archaeological site count,DoD 2023 p3
+data_recovery,157,sites,Data recovery undertaken; subset of reported 253,DoD 2023 p3
+treatment_exclusions,14,sites,Excluded from data recovery by treatment plan; overlap with other categories unknown,DoD 2023 p2
+evaluated_area,6000,acres,Land evaluated for solar development,DoD 2023 p2
+candidate_lease,4000,acres,Land considered appropriate to lease,DoD 2023 p2
+final_lease,2519,acres,Reported actual area,DoD 2023 p2
