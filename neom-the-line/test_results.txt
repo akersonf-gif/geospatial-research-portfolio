@@ -1,0 +1,6 @@
+Common valid: 402158 / 405000 (99.30%)
+Compound A/B outer envelopes: 14.1 56.0 ha; total 70.1 ha
+Edge sensitivity: 9.5 ha
+PASS: aligned four-date imagery, quality checks, polygons, tables and figures
+Approximate trace lengths (km): {'2022-12-21': 2.86, '2024-12-05': 3.49, '2026-12-30': 3.49}
+PASS: viewer logic, date selection, detail focus, swipe, annotation toggle (mock canvas).

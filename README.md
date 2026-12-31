@@ -1,9 +1,17 @@
 # Geospatial Analysis Portfolio
 ### Fallon Akerson | Archaeology · GIS · Remote Sensing · Python
 
-Applied geospatial learning projects informed by field experience in archaeological survey, construction monitoring and digital documentation. These three reproducible notebooks use real public scientific datasets to practice quality assurance, remote sensing, spatial analysis and research communication.
+Applied geospatial learning projects informed by field experience in archaeological survey, construction monitoring and digital documentation. These three reproducible notebooks and an additional satellite construction chronology use real public scientific datasets to practice quality assurance, remote sensing, spatial analysis and research communication.
 
 > **About this portfolio:** The notebooks were developed with AI assistance as learning demonstrations and successfully executed in Python. They are not past employer deliverables, independent professional production code, or claims that Fallon performed these analyses during employment. No private employer records or precise archaeological site locations are included.
+
+## Featured study | NEOM: The Line in Four Frames
+
+[**Explore the full case study**](neom-the-line/README.md) · [Interactive image comparison (download HTML)](neom-the-line/index.html) · [Public data provenance](neom-the-line/source.json)
+
+A six-year satellite construction chronology of the western coastal segment in Tabuk Province, Saudi Arabia, using actual December 2020, 2022, 2024 and 2026 Sentinel-2 imagery. Inspired by Fallon's field experience in the NEOM region, the study documents a visually traceable coastal cut and two rectangular compound envelopes, with annotated imagery, estimated dimensions, and reproducible Python analysis. This is an independent learning study, not an employer deliverable.
+
+![NEOM four-date annotated timeline](neom-the-line/outputs/neom_timeline.jpg)
 
 ## Projects
 
