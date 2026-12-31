@@ -1,0 +1,34 @@
+{
+  "provider": "USGS 3D Elevation Program (3DEP) National Map Bare Earth DEM dynamic ImageServer",
+  "retrieved": "2026-12-31",
+  "export_url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-117.0%2C39.45%2C-116.35%2C40.3&bboxSR=4326&imageSR=26911&size=1900%2C3150&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+  "sha256": "f65d41042830bb60fb56ff80aa4bb0f98b66e64930d135ef1cd9e56453fb29fd",
+  "shape": [
+    3150,
+    1900
+  ],
+  "crs": "EPSG:26911 NAD83 / UTM zone 11N",
+  "vertical_reference": "3DEP elevations in metres, typically NAVD88; historical literature elevations not precisely datum-harmonized",
+  "geotransform": [
+    499451.6196866065,
+    30.013432556851125,
+    0.0,
+    4461257.202123681,
+    0.0,
+    -30.0134325568511
+  ],
+  "pixel_size_m": 30.013432556851125,
+  "water_level_sources": [
+    {
+      "level_m": 1750,
+      "description": "late glacial highstand, approximate",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/jqs.3248"
+    },
+    {
+      "level_m": 1724,
+      "description": "major recessional shoreline, approximate",
+      "source": "https://edoc.unibas.ch/95070/1/20230626173658_6499b09a7528a.pdf"
+    }
+  ],
+  "source_license": "USGS public-domain data; acknowledge USGS; derived model is not USGS-endorsed."
+}

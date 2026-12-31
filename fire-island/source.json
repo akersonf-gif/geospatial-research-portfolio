@@ -1,0 +1,329 @@
+{
+  "title": "Old Inlet LiDAR snapshots",
+  "bounds_utm18n": [
+    676600,
+    4509400,
+    679000,
+    4511000
+  ],
+  "analysis_crs": "EPSG:26918",
+  "cell_size_m": 2,
+  "datasets": [
+    {
+      "year": "2010",
+      "metadata": "https://www.fisheries.noaa.gov/inport/item/66263",
+      "stac_catalog": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/USACE_NY_DEM_2010_9442/stac/noaa_item_collection_m9442.json",
+      "source_horizontal_crs": "EPSG:4269",
+      "vertical_datum": "NAVD88 metres",
+      "assets": [
+        {
+          "id": "2010_NCMP_NY_22_BareEarth_1mGrid",
+          "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/USACE_NY_DEM_2010_9442/2010_NCMP_NY_22_BareEarth_1mGrid.tif",
+          "acquisition": {
+            "start_datetime": "2010-08-19T00:00:00+00:00",
+            "end_datetime": "2010-08-27T00:00:00+00:00",
+            "datetime": "2010-08-19T00:00:00Z"
+          },
+          "bbox": [
+            -72.90598830402749,
+            40.71997248114708,
+            -72.85722107553796,
+            40.737575089054275
+          ],
+          "shape": [
+            1956,
+            5419
+          ]
+        },
+        {
+          "id": "2010_NCMP_NY_23_BareEarth_1mGrid",
+          "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/USACE_NY_DEM_2010_9442/2010_NCMP_NY_23_BareEarth_1mGrid.tif",
+          "acquisition": {
+            "start_datetime": "2010-08-19T00:00:00+00:00",
+            "end_datetime": "2010-08-27T00:00:00+00:00",
+            "datetime": "2010-08-19T00:00:00Z"
+          },
+          "bbox": [
+            -72.95391860163932,
+            40.70232488055463,
+            -72.90501637594032,
+            40.72491309378746
+          ],
+          "shape": [
+            2510,
+            5434
+          ]
+        }
+      ],
+      "aligned_sha256": "f68f0da10580f6ebb858acce81493c163a97c74858b49788e28d31b3dbf31e87",
+      "aligned_transform": [
+        676600.0,
+        2.0,
+        0.0,
+        4511000.0,
+        0.0,
+        -2.0
+      ]
+    },
+    {
+      "year": "2013",
+      "metadata": "https://www.fisheries.noaa.gov/inport/item/65565",
+      "stac_catalog": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/USACE_Long_Isl_NY_DEM_2013_9411/stac/noaa_item_collection_m9411.json",
+      "source_horizontal_crs": "EPSG:6318",
+      "vertical_datum": "NAVD88 metres",
+      "assets": [
+        {
+          "id": "2013_NCMP_NY_23_BareEarth_1mGrid",
+          "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/USACE_Long_Isl_NY_DEM_2013_9411/2013_NCMP_NY_23_BareEarth_1mGrid.tif",
+          "acquisition": {
+            "datetime": "2013-09-26T00:00:00Z"
+          },
+          "bbox": [
+            -72.956375989921,
+            40.699509539237,
+            -72.903847192561,
+            40.753064254517
+          ],
+          "shape": [
+            5951,
+            5837
+          ]
+        },
+        {
+          "id": "2013_NCMP_NY_22_BareEarth_1mGrid",
+          "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/USACE_Long_Isl_NY_DEM_2013_9411/2013_NCMP_NY_22_BareEarth_1mGrid.tif",
+          "acquisition": {
+            "datetime": "2013-09-26T00:00:00Z"
+          },
+          "bbox": [
+            -72.916608171346,
+            40.694982901368,
+            -72.856007019826,
+            40.75787886928801
+          ],
+          "shape": [
+            6989,
+            6734
+          ]
+        }
+      ],
+      "aligned_sha256": "8a5524efc535c75d7c64b869dd322abfacb2af879e8b0a7c3f54796a9f1b6d57",
+      "aligned_transform": [
+        676600.0,
+        2.0,
+        0.0,
+        4511000.0,
+        0.0,
+        -2.0
+      ]
+    },
+    {
+      "year": "2022",
+      "metadata": "https://www.fisheries.noaa.gov/inport/item/70179",
+      "stac_catalog": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/USACE_NJ_NY_DEM_2022_9851/stac/noaa_item_collection_m9851.json",
+      "source_horizontal_crs": "EPSG:6347",
+      "vertical_datum": "NAVD88 metres",
+      "assets": [
+        {
+          "id": "2022_USGS_NY_18TXL7710_BareEarth_1mGrid",
+          "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/USACE_NJ_NY_DEM_2022_9851/ny_utm18/2022_USGS_NY_18TXL7710_BareEarth_1mGrid.tif",
+          "acquisition": {
+            "start_datetime": "2022-11-06T00:00:00+00:00",
+            "end_datetime": "2022-11-09T00:00:00+00:00",
+            "datetime": "2022-11-06T00:00:00Z"
+          },
+          "bbox": [
+            -72.90427343177237,
+            40.721684905503494,
+            -72.89213228939883,
+            40.730921499907026
+          ],
+          "shape": [
+            1002,
+            1002
+          ]
+        },
+        {
+          "id": "2022_USGS_NY_18TXL7810_BareEarth_1mGrid",
+          "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/USACE_NJ_NY_DEM_2022_9851/ny_utm18/2022_USGS_NY_18TXL7810_BareEarth_1mGrid.tif",
+          "acquisition": {
+            "start_datetime": "2022-11-06T00:00:00+00:00",
+            "end_datetime": "2022-11-09T00:00:00+00:00",
+            "datetime": "2022-11-06T00:00:00Z"
+          },
+          "bbox": [
+            -72.89240061497598,
+            40.722737514379666,
+            -72.88029806239028,
+            40.73070590277585
+          ],
+          "shape": [
+            861,
+            1002
+          ]
+        },
+        {
+          "id": "2022_USGS_NY_18TXL7709_BareEarth_1mGrid",
+          "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/USACE_NJ_NY_DEM_2022_9851/ny_utm18/2022_USGS_NY_18TXL7709_BareEarth_1mGrid.tif",
+          "acquisition": {
+            "start_datetime": "2022-11-06T00:00:00+00:00",
+            "end_datetime": "2022-11-09T00:00:00+00:00",
+            "datetime": "2022-11-06T00:00:00Z"
+          },
+          "bbox": [
+            -72.90487109158352,
+            40.71243342600412,
+            -72.89208956793996,
+            40.72215852815151
+          ],
+          "shape": [
+            1055,
+            1055
+          ]
+        },
+        {
+          "id": "2022_USGS_NY_18TXL7611_BareEarth_1mGrid",
+          "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/USACE_NJ_NY_DEM_2022_9851/ny_utm18/2022_USGS_NY_18TXL7611_BareEarth_1mGrid.tif",
+          "acquisition": {
+            "start_datetime": "2022-11-06T00:00:00+00:00",
+            "end_datetime": "2022-11-09T00:00:00+00:00",
+            "datetime": "2022-11-06T00:00:00Z"
+          },
+          "bbox": [
+            -72.91582535925038,
+            40.73090306468285,
+            -72.90372043428117,
+            40.738977219700715
+          ],
+          "shape": [
+            873,
+            1002
+          ]
+        },
+        {
+          "id": "2022_USGS_NY_18TXL7610_BareEarth_1mGrid",
+          "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/USACE_NJ_NY_DEM_2022_9851/ny_utm18/2022_USGS_NY_18TXL7610_BareEarth_1mGrid.tif",
+          "acquisition": {
+            "start_datetime": "2022-11-06T00:00:00+00:00",
+            "end_datetime": "2022-11-09T00:00:00+00:00",
+            "datetime": "2022-11-06T00:00:00Z"
+          },
+          "bbox": [
+            -72.9161063195462,
+            40.72190043687084,
+            -72.90396664487784,
+            40.73113588463034
+          ],
+          "shape": [
+            1002,
+            1002
+          ]
+        },
+        {
+          "id": "2022_USGS_NY_18TXL7711_BareEarth_1mGrid",
+          "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/USACE_NJ_NY_DEM_2022_9851/ny_utm18/2022_USGS_NY_18TXL7711_BareEarth_1mGrid.tif",
+          "acquisition": {
+            "start_datetime": "2022-11-06T00:00:00+00:00",
+            "end_datetime": "2022-11-09T00:00:00+00:00",
+            "datetime": "2022-11-06T00:00:00Z"
+          },
+          "bbox": [
+            -72.90399087895068,
+            40.730687465263024,
+            -72.89184801220443,
+            40.739924112114835
+          ],
+          "shape": [
+            1002,
+            1002
+          ]
+        },
+        {
+          "id": "2022_USGS_NY_18TXL7609_BareEarth_1mGrid",
+          "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/USACE_NJ_NY_DEM_2022_9851/ny_utm18/2022_USGS_NY_18TXL7609_BareEarth_1mGrid.tif",
+          "acquisition": {
+            "start_datetime": "2022-11-06T00:00:00+00:00",
+            "end_datetime": "2022-11-09T00:00:00+00:00",
+            "datetime": "2022-11-06T00:00:00Z"
+          },
+          "bbox": [
+            -72.91628943727713,
+            40.71603071507829,
+            -72.90424920113996,
+            40.72213318904451
+          ],
+          "shape": [
+            654,
+            1002
+          ]
+        },
+        {
+          "id": "2022_USGS_NY_18TXL7910_BareEarth_1mGrid",
+          "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/USACE_NJ_NY_DEM_2022_9851/ny_utm18/2022_USGS_NY_18TXL7910_BareEarth_1mGrid.tif",
+          "acquisition": {
+            "start_datetime": "2022-11-06T00:00:00+00:00",
+            "end_datetime": "2022-11-09T00:00:00+00:00",
+            "datetime": "2022-11-06T00:00:00Z"
+          },
+          "bbox": [
+            -72.88043975613863,
+            40.726584538571394,
+            -72.87019173477104,
+            40.73048909327487
+          ],
+          "shape": [
+            413,
+            856
+          ]
+        },
+        {
+          "id": "2022_USGS_NY_18TXL7911_BareEarth_1mGrid",
+          "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/USACE_NJ_NY_DEM_2022_9851/ny_utm18/2022_USGS_NY_18TXL7911_BareEarth_1mGrid.tif",
+          "acquisition": {
+            "start_datetime": "2022-11-06T00:00:00+00:00",
+            "end_datetime": "2022-11-09T00:00:00+00:00",
+            "datetime": "2022-11-06T00:00:00Z"
+          },
+          "bbox": [
+            -72.8803223023204,
+            40.7302526293547,
+            -72.86817650121327,
+            40.7394915689606
+          ],
+          "shape": [
+            1002,
+            1002
+          ]
+        },
+        {
+          "id": "2022_USGS_NY_18TXL7811_BareEarth_1mGrid",
+          "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/USACE_NJ_NY_DEM_2022_9851/ny_utm18/2022_USGS_NY_18TXL7811_BareEarth_1mGrid.tif",
+          "acquisition": {
+            "start_datetime": "2022-11-06T00:00:00+00:00",
+            "end_datetime": "2022-11-09T00:00:00+00:00",
+            "datetime": "2022-11-06T00:00:00Z"
+          },
+          "bbox": [
+            -72.89215652640107,
+            40.73047065347423,
+            -72.88001219208113,
+            40.7397084469138
+          ],
+          "shape": [
+            1002,
+            1002
+          ]
+        }
+      ],
+      "aligned_sha256": "9fa52491f038eadec750cd0f5162191ab7f9bad56356714c75ab36116236f692",
+      "aligned_transform": [
+        676600.0,
+        2.0,
+        0.0,
+        4511000.0,
+        0.0,
+        -2.0
+      ]
+    }
+  ]
+}

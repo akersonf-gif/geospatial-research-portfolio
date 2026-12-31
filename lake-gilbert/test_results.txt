@@ -1,0 +1,8 @@
+1722 m: 189.07 km², 1.083 km³, max depth 9.0 m
+1724 m: 215.39 km², 1.487 km³, max depth 11.0 m
+1726 m: 238.44 km², 1.942 km³, max depth 13.0 m
+1748 m: 399.46 km², 9.151 km³, max depth 35.0 m
+1750 m: 409.42 km², 9.959 km³, max depth 37.0 m
+1752 m: 419.19 km², 10.788 km³, max depth 39.0 m
+PASS: source hash, connected lake masks, edge checks, monotonic area, hydrograph, maps and 3D visualization
+PASS: viewer water level, preset controls, full-resolution statistics and dry mode (mock canvas).
