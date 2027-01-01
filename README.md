@@ -43,7 +43,7 @@ Inspired by Fallon's 2021 survey in the Great Salt Lake Desert's former Old Rive
 
 Inspired by Fallon's 2022 Phase III excavation with Statistical Research, Inc. The official DoD report documents 253 sites and data recovery at 157. Real USGS terrain, slope and relief layers, an aggregate evidence audit and original atlas illustrate the relationship between large-scale renewable development and heritage protection, without site locations.
 
-![Edwards Sanborn archaeology atlas](edwards-sanborn/Desert_Archives_Atlas.jpg)
+![Bissell Basin archaeology, regional USGS relief and published counts](edwards-sanborn/Bissell_Basin_Archaeology.jpg)
 
 **What this shows:** The terrain panel shows the broad desert setting; the bars compare land evaluated with land leased and documented sites with sites undergoing recovery. 157 of 253 reported sites received recovery work, not necessarily destruction.
 
@@ -67,7 +67,7 @@ Using published laboratory radiocarbon data from 11 samples across six building 
 
 **What this shows:** Horizontal bands are separate published calibrated date intervals, not single construction dates. Gaps between bands indicate alternatives in the reported calibration.
 
-### AlUla Paleolithic | From Stone to Story
+### AlUla Paleolithic | AlUla’s Paleolithic Toolmakers
 
 [Explore the artifact evidence study](alula-lithic-evidence/README.md) · [Interactive evidence atlas (download HTML)](alula-lithic-evidence/index.html)
 
