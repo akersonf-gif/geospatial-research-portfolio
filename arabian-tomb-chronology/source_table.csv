@@ -1,0 +1,52 @@
+source_row,reported_tomb_type,uncalibrated_bp,sigma_bp,older_cal_year,younger_cal_year,era,irsf_flag,possible_duplicate_sample
+T01,Cairn,3250,25,1607,1444,BC,false,false
+T02,Ringed Cairn/Tower with Wedge Tail,3930,20,2476,2305,BC,false,false
+T03,Ringed Cairn/Tower with Triangle,3690,25,2194,1979,BC,false,false
+T04,Double Step Tower Tomb,3270,25,1614,1461,BC,false,false
+T05,Ringed Cairn/Tower with Wall Tail,3390,30,1863,1564,BC,false,false
+T05,Ringed Cairn/Tower with Wall Tail,2640,25,889,781,BC,false,false
+T05,Ringed Cairn/Tower with Wall Tail,2490,25,773,523,BC,false,false
+T05,Ringed Cairn/Tower with Wall Tail,2320,20,409,373,BC,false,false
+T05,Ringed Cairn/Tower with Wall Tail,2310,25,409,233,BC,false,false
+T05,Ringed Cairn/Tower with Wall Tail,2300,20,404,234,BC,false,true
+T06,Cairn,3980,25,2574,2459,BC,false,false
+T06,Cairn,2450,50,759,409,BC,false,false
+T06,Cairn,2090,25,175,1,BC,false,false
+T06,Cairn,1910,20,70,208,AD,false,false
+T07,Ringed Cairn/Tower with Triangle,3840,25,2454,2201,BC,false,false
+T08,Double Step Tower Tomb,3030,20,1386,1217,BC,false,false
+T09,Tower/Ringed Tower with Trapezoidal Tail,3880,20,2461,2291,BC,false,false
+T10,Tower Tomb,3920,20,2471,2306,BC,false,false
+T11,Tower/Ringed Tower with Trapezoidal Tail,3880,20,2461,2291,BC,false,false
+T11,Tower/Ringed Tower with Trapezoidal Tail,3690,30,2197,1975,BC,false,false
+T12,Infilled Ringed Cairn,3990,20,2571,2466,BC,false,false
+T13,Infilled Ringed Cairn,4050,20,2630,2476,BC,false,false
+T14,Tower/Ringed Tower with Trapezoidal Tail,3700,25,2197,1983,BC,false,false
+T15,Tower/Ringed Tower with Trapezoidal Tail,3860,25,2457,2209,BC,false,false
+T16,Tower/Ringed Tower with Trapezoidal Tail,3600,25,2027,1890,BC,true,false
+T17,Tower/Ringed Tower with Trapezoidal Tail,3120,25,1447,1298,BC,false,false
+T17,Tower/Ringed Tower with Trapezoidal Tail,2280,20,399,231,BC,false,false
+T17,Tower/Ringed Tower with Trapezoidal Tail,2280,20,399,231,BC,false,false
+T17,Tower/Ringed Tower with Trapezoidal Tail,2080,20,165,2,BC,false,false
+T18,Tower,3800,25,2339,2141,BC,true,false
+T19,Infilled Ringed Cairn,3460,25,1881,1691,BC,false,false
+T20,Ringed Cairn/Tower with Triangle,3800,25,2339,2141,BC,false,false
+T21,Tower/Ringed Tower with Trapezoidal Tail (?),4010,20,2574,2471,BC,false,false
+T22,Spoked Ringed Cairn/Tower with Cairn Tail,3960,25,2571,2348,BC,false,false
+T23,Tower,3670,25,2139,1960,BC,false,false
+T24,Infilled Ringed Cairn with Trapezoidal Tail,4030,20,2620,2472,BC,false,false
+T25,Tower/Ringed Tower with Trapezoidal Tail,3870,25,2461,2210,BC,false,false
+T26,Infilled Ringed Cairn with Trapezoidal Tail,3980,25,2574,2459,BC,false,false
+T27,Tower,3900,25,2466,2297,BC,true,false
+T28,Tower,3830,25,2450,2150,BC,true,false
+T29,Tower,3720,20,2199,2035,BC,false,false
+T30,Infilled Ringed Cairn with Trapezoidal Tail (?),4000,25,2574,2468,BC,false,false
+T31,Ringed Cairn/Tower with Trapezoidal Tail,3430,20,1872,1636,BC,false,false
+T32,Infilled Ringed Cairn,4220,20,2899,2703,BC,false,false
+T33,Ringed Cairn/Tower with Wall Tail,3500,25,1894,1744,BC,false,false
+T34,Ringed Cairn/Tower with Trapezoidal Tail,4110,30,2867,2573,BC,false,false
+T35,Infilled Ringed Cairn,3840,25,2454,2201,BC,false,false
+T36,Tower,3930,25,2557,2302,BC,false,false
+T37,Ringed Cairn/Tower with Cairn Tail,4020,25,2618,2468,BC,false,false
+T38,Infilled Ringed Cairn,4180,25,2886,2668,BC,false,false
+T39,Tower,3120,35,1494,1283,BC,false,false

@@ -99,6 +99,15 @@ An urban environmental GIS study inspired by Fallon's 2026 construction monitori
 
 **What this shows:** The map compares land surface sealing in distance bands from the drainage axis. The nearest band is about 63% impervious, showing existing urban pressure rather than a measured restoration effect.
 
+## Published archaeological data and QA
+
+Three independent, AI-assisted public-data studies build directly on the methods used in Fallon's Saudi fieldwork, without attributing other teams' results to her.
+
+- [**Animals through time — AlUla rock art**](alula-rock-art/README.md): 33 published motif categories, early/late proportions, and a documented four-count discrepancy.
+- [**Western Nafud — archaeological record quality**](western-nafud-qa/README.md): 8,558 unique analyzed records from Oxford EAMENA's openly licensed dataset; duplicate quarantine, confidence classifications, and field completeness. No site coordinates republished.
+- [**Bronze Age tomb chronology**](arabian-tomb-chronology/README.md): 51 published determinations (40 Bronze Age); calibrated date intervals and screening flag audit. Comparative research, not the Nabataean excavation at Al-Bad'a.
+- [**Local Building Materials HIA — supplementary evidence audit**](alula-lithic-evidence/hia-audit/README.md): source-level Site 2 versus Site 3 summary, retaining discrepant counts rather than inventing a reconciliation.
+
 ## Regional landscape and terrain studies
 
 ### 01 | Lake Gilbert: A lost Great Basin landscape
