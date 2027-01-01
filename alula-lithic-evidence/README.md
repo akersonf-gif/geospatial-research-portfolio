@@ -1,4 +1,4 @@
-# From Stone to Story
+# AlUla’s Paleolithic Toolmakers
 ## Stone, Water & the HIA Decision | AlUla, Saudi Arabia
 
 ![Source-based artifact evidence overview](outputs/lithic_evidence.jpg)
@@ -24,7 +24,7 @@ Run `python analysis.py` and `python -m unittest discover -s tests` from the pro
 ### Source and attribution
 Sarah K. Doherty, Jamie Quartermaine & Jennifer Tremblay (2023), “HIA Success Story in AlUla: A Beneficial Balance,” *Research on Heritage Impact Assessment: Proceedings of the AlUla International Conference on Heritage Impact Assessment*, ISBN 978-9953-591-75-9, printed pp. 217–246. [Site 3 findings, PDF page 120](https://www.researchgate.net/profile/Jose-Gallego-6/publication/382369174_Research_on_Heritage_Impact_Assessment_Proceedings_of_AlUla_International_Conference_on_Heritage_Impact_Assessment/links/6728de2e77b63d1220da5b08/Research-on-Heritage-Impact-Assessment-Proceedings-of-AlUla-International-Conference-on-Heritage-Impact-Assessment.pdf#page=120); [original published tool figures 6–9, PDF page 121](https://www.researchgate.net/profile/Jose-Gallego-6/publication/382369174_Research_on_Heritage_Impact_Assessment_Proceedings_of_AlUla_International_Conference_on_Heritage_Impact_Assessment/links/6728de2e77b63d1220da5b08/Research-on-Heritage-Impact-Assessment-Proceedings-of-AlUla-International-Conference-on-Heritage-Impact-Assessment.pdf#page=121).
 [RCU 2023 annual report: local materials strategy](https://www.rcu.gov.sa/getmedia/b721eea8-91ad-4649-b1f0-786750166797/rcu-annual-report-2023-en-public.pdf#page=29).
-Source photographs and maps are linked only, not reproduced. Original diagrams are abstract generic typological schematics, not specimen drawings, scaled images, reconstructions or replicas. No exact site identifiers, locations or artifact measurements are included.
+Actual Site 3 specimens are shown in the original proceedings, figures 6–9 (PDF page 121): two photographed Acheulean handaxes, a Paleolithic chopper and a grouped tool figure. The proceedings explicitly reserve reproduction rights; no reprint permission has been verified. Source photographs and maps are linked only, not reproduced. Original diagrams are abstract generic typological schematics, not specimen drawings, scaled images, reconstructions or replicas. No exact site identifiers, locations or artifact measurements are included.
 
 The interactive dashboard can be regenerated with `python make_dashboard.py`. Node.js is optional for checking the filter logic: `node tests/test_dashboard.js`.
 
