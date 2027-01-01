@@ -51,7 +51,7 @@ Inspired by Fallon's 2022 Phase III excavation with Statistical Research, Inc. T
 
 [Explore the full case study](alula-old-town/README.md) · [Interactive street atlas (download HTML)](alula-old-town/index.html)
 
-Inspired by Fallon's 2023 archaeological monitoring of utility trenches along Old Town streets including Incense Street. She did not perform mudbrick building conservation or architectural survey. A 579 m unnamed public pedestrian route, actual Copernicus surface model and measured digitized route geometry explore the organization of heritage documentation. The selected route is not verified as Incense Street, the official project route or actual utility alignment.
+Inspired by Fallon's two Old Town infrastructure monitoring assignments (October 2022 and 2023); the latter involved utility trenching along Incense Road during renewal of water and wastewater networks documented in the [2023 RCU annual report](https://www.rcu.gov.sa/getmedia/b721eea8-91ad-4649-b1f0-786750166797/RCU-Annual-Report-2023-EN-Public.pdf#page=21). She did not perform mudbrick building conservation or architectural survey. A 579 m unnamed public pedestrian route, actual Copernicus surface model and measured digitized route geometry explore the organization of heritage documentation. The selected route is not verified as Incense Road, the official project route or actual utility alignment.
 
 ![AlUla street archaeology atlas](alula-old-town/outputs/old_town_street_atlas.jpg)
 
@@ -115,7 +115,7 @@ Inspired by two University of Utah excavation seasons in Grass Valley, Nevada (J
 
 [View the research poster (PDF)](grass-valley-fieldwork-metadata/Grass_Valley_Fieldwork_Metadata_Research_Poster.pdf)
 
-An independent, AI-assisted pilot combining six archival field-photo records, two independently documented lodging date windows, and NOAA station observations. The poster examines activity types, timestamp inconsistencies and location-metadata completeness, without reproducing personal photographs or precise site locations. Review draft.
+An independent, AI-assisted pilot combining six archival field-photo records, two independently documented lodging date windows, and NOAA station observations. The poster examines activity types, timestamp inconsistencies and location-metadata completeness, without reproducing personal photographs or precise site locations. Independent research project, not an employment writing sample.
 
 **What this shows:** The archival records document excavation, screening and scaled artifact photography. The lodging date windows corroborate both field seasons without implying continuous residence or days worked, while timestamp discrepancies demonstrate why incidental metadata cannot substitute for controlled field records.
 
