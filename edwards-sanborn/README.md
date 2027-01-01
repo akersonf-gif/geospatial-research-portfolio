@@ -1,9 +1,9 @@
 # Desert Archives | Edwards Sanborn
 ## Archaeology at the edge of renewable energy
 
-![Desert Archives regional atlas](Desert_Archives_Atlas.jpg)
+![Desert Archives: Bissell Basin archaeology, regional USGS terrain](Bissell_Basin_Archaeology.jpg)
 
-**What this shows:** The relief-shaded terrain panel shows broad desert topography with a legend for elevations before shading. Bar lengths compare acres evaluated, considered for leasing, and ultimately included; the second plot distinguishes the reported 253 sites from the 157 where archaeological data recovery took place. Data recovery is not a count of sites destroyed.
+**What this shows:** The regional map displays actual USGS 3DEP elevation, derived relief and contours, broad geographic labels and separately reported program-level counts (253 reported, 157 data recovery, 102 newly recorded). No archaeological site locations are plotted. The original analytical atlas remains available as `Desert_Archives_Atlas.jpg`. Data recovery is not a count of sites destroyed.
 
 Independent public-data GIS and Python study inspired by Fallon's Phase III data recovery work for Statistical Research, Inc. at Edwards AFB (2022). This is not an original employer GIS project or a map of archaeological features. No site coordinates, project-level boundaries, excavation locations, or cultural resource predictions are shared.
 
