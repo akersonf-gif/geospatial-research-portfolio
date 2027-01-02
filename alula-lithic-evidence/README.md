@@ -1,14 +1,16 @@
 # AlUla’s Paleolithic Toolmakers
 ## Stone, Water & the HIA Decision | AlUla, Saudi Arabia
 
-![Source-based artifact evidence overview](outputs/lithic_evidence.jpg)
+![Survey metrics and schematic diagnostic tools: 60 newly recorded sites, 2 previously known, 264 features, at least 22 Paleolithic-related sites](outputs/lithic_evidence.jpg)
+
+**Figure description:** This original schematic summarizes the documented Site 3 survey area, site and feature counts, significance assessments and diagnostic lithics. Generic tool silhouettes illustrate the typologies; they are not drawings of the actual Site 3 specimens. The reported Acheulean handaxes and Middle Paleolithic Levallois flakes provide diagnostic evidence; the bifacial chopper is suggestive, and undiagnostic scatters are not assigned a date.
 
 [Open the interactive artifact evidence dashboard (download HTML)](index.html) · [Evidence data](data/evidence.csv) · [Survey metrics](data/metrics.csv)
 
 Independent portfolio analysis of a published 2023 conference case study. This is not a new excavation report, artifact catalog, unreported dataset or claim of independent field discoveries. Fallon identified case-study Site 3 as matching her Local Building Materials assignment; the publication anonymizes the locations and does not independently establish the project name or her individual role. All discovery and conservation conclusions are attributed to the published Chronicle Heritage team.
 
 ### Research question
-How did a small walkover survey change a development recommendation, and which reported lithic types support the chronological inference?
+How did the walkover survey change the development recommendation, and what lithics support that inference?
 
 ### Findings
 - 2.85 km² study area; 60 newly recorded sites, 2 previously known, and 264 features. These are distinct counting units.
