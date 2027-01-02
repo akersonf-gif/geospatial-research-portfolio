@@ -1,7 +1,7 @@
 # Geospatial Analysis Portfolio
 ### Fallon Akerson | Archaeology · GIS · Remote Sensing · Python
 
-Eleven selected projects (ten public-data case studies and one archival-metadata pilot), with additional studies archived below and one clearly separated synthetic training exercise connecting archaeological field experience to practical Earth observation, terrain analysis, heritage conservation and research communication.
+Ten selected public-data case studies, with additional studies archived below and one clearly separated synthetic training exercise connecting archaeological field experience to practical Earth observation, terrain analysis, heritage conservation and research communication.
 
 > **About this portfolio:** Independent, AI-assisted learning demonstrations, executed in Python and grounded in public scientific data. They are not past employer deliverables, peer-reviewed research, or claims that Fallon performed these analyses during employment. No private employer records or precise archaeological site locations are included.
 
@@ -95,14 +95,6 @@ Inspired by two University of Utah excavation seasons in Grass Valley, Nevada (J
 
 **What this shows:** The two maps show modeled connected water extent for published shoreline elevation scenarios. A 26 m change corresponds to approximately 194 km² more modeled water surface.
 
-### Recovering a Field Season
-
-[View the research poster (PDF)](grass-valley-fieldwork-metadata/Grass_Valley_Fieldwork_Metadata_Research_Poster.pdf)
-
-An independent, AI-assisted pilot combining six archival field-photo records, two independently documented lodging date windows, and NOAA station observations. The poster examines activity types, timestamp inconsistencies and location-metadata completeness, without reproducing personal photographs or precise site locations. Independent research project, not an employment writing sample.
-
-**What this shows:** The archival records document excavation, screening and scaled artifact photography. The lodging date windows corroborate both field seasons without implying continuous residence or days worked, while timestamp discrepancies demonstrate why incidental metadata cannot substitute for controlled field records.
-
 ### Mojave Solar Change Detection
 
 [Open the notebook](04_mojave_sentinel2_change.ipynb) · [Data provenance](mojave_sentinel2_metadata.json)
@@ -125,6 +117,8 @@ These standalone projects remain available, with their original analyses and cit
 - [Beneath the Souq](alula-old-town/README.md): public pedestrian-route geometry and heritage monitoring context.
 - [Project SECURE](project-secure/README.md): public aggregate reporting and heritage mitigation audit.
 - [Western Nafud archaeological record quality](western-nafud-qa/README.md): 8,558 unique records from Oxford EAMENA's openly licensed dataset; no site coordinates republished.
+
+- [Recovering a Field Season](grass-valley-fieldwork-metadata/README.md): independent archival metadata exercise.
 
 ## Optional learning exercise | synthetic data only
 
