@@ -35,7 +35,9 @@ A six-year construction chronology of the western coastal segment in Tabuk Provi
 
 A visual and relational data study translating the published NEOM terrestrial survey findings into source-linked records. The original schematics and data filters distinguish verified figures from independent comparative evidence and unpublished counts. Demonstrates SQL schema design, data normalization, source provenance and validation.
 
-![NEOM evidence atlas](neom-evidence-atlas/NEOM_Evidence_Atlas.jpg)
+**Research question:** What does the published NEOM survey reveal about ancient stone-built features, and what can we establish about their types, distribution and significance?
+
+![NEOM archaeological evidence graphic with original cairn and stone-circle schematics, published regional survey figures and separate EAMENA comparison](neom-evidence-atlas/NEOM_Evidence_Atlas_Research.jpg)
 
 **What this shows:** More than 2,000 sites across 5,948 km², with published independent comparative counts of 32 probable kites and at least eight possible mustatil-type structures separated from the NEOM program totals. No NEOM per-type breakdown is supplied by the project abstracts; unknown values remain unknown.
 
