@@ -37,7 +37,7 @@ A visual and relational data study translating the published NEOM terrestrial su
 
 **Research question:** What does the published NEOM survey reveal about ancient stone-built features, and what can we establish about their types, distribution and significance?
 
-![NEOM archaeological evidence graphic with original cairn and stone-circle schematics, published regional survey figures and separate EAMENA comparison](neom-evidence-atlas/NEOM_Evidence_Atlas_Research.jpg)
+![NEOM archaeological evidence graphic with six original stone-feature schematics, published regional survey figures and separate EAMENA comparison](neom-evidence-atlas/NEOM_Evidence_Atlas_Research.jpg)
 
 **What this shows:** More than 2,000 sites across 5,948 km², with published independent comparative counts of 32 probable kites and at least eight possible mustatil-type structures separated from the NEOM program totals. No NEOM per-type breakdown is supplied by the project abstracts; unknown values remain unknown.
 
@@ -93,8 +93,8 @@ An urban environmental GIS study inspired by Fallon's 2026 construction monitori
 
 These independent, AI-assisted public-data studies relate to methods used in Fallon's Saudi fieldwork, without attributing other teams' results to her.
 
-- [**Animals Through Time**](alula-rock-art/README.md): 33 published motif categories, early/late proportions, and a documented four-count discrepancy. Source: [Guagnin et al. (2026), Table 1](https://doi.org/10.1111/aae.70015).
-- [**Dated Remains: Bronze Age Tomb Types**](arabian-tomb-chronology/README.md): 51 published determinations (40 Bronze Age); calibrated date intervals and screening flag audit. Comparative research, not the Nabataean excavation at Al-Bad'a.
+- [**Animals Through Time**](alula-rock-art/README.md): 33 published motif categories, early/late proportions, and a documented four-count discrepancy. Includes an illustrated research poster using published rock art photographs. Source: [Guagnin et al. (2026), Table 1](https://doi.org/10.1111/aae.70015).
+- [**Dated Remains: Bronze Age Tomb Types**](arabian-tomb-chronology/README.md): 51 published determinations (40 Bronze Age); calibrated date intervals and screening flag audit. Includes an illustrated poster and separately credited comparative Khaybar tomb photographs. Comparative research, not the Nabataean excavation at Al-Bad'a.
 - [**Local Building Materials HIA — supplementary evidence audit**](alula-lithic-evidence/hia-audit/README.md): source-level Site 2 versus Site 3 summary, retaining discrepant counts rather than inventing a reconciliation.
 
 ## Regional landscape and terrain studies

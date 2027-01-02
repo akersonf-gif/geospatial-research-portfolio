@@ -1,10 +1,10 @@
 # The Stones Between Two Worlds
 ## NEOM's terrestrial archaeological evidence | SQL and Python
-![NEOM archaeological evidence graphic with original cairn and stone-circle schematics, published regional survey figures and separate EAMENA comparison](NEOM_Evidence_Atlas_Research.jpg)
+![NEOM archaeological evidence graphic with six original stone-feature schematics, published regional survey figures and separate EAMENA comparison](NEOM_Evidence_Atlas_Research.jpg)
 
 **Research question:** What does the published NEOM survey reveal about ancient stone-built features, and what can we establish about their types, distribution and significance?
 
-**Reading the figure:** The three panels distinguish documented survey totals, schematic examples of cairns and stone circles, and the separate EAMENA remote-sensing study. The figures do not map archaeological sites; the NEOM conference abstracts do not provide counts by stone-feature type or period.
+**Reading the figure:** The three panels distinguish documented survey totals, six generic stone-built feature schematics, and the separate EAMENA remote-sensing study. The figures do not map archaeological sites; the NEOM conference abstracts do not provide counts by stone-feature type or period.
 
 **What this shows:** Verified program totals and examples named in the NEOM machine-learning abstract, plus separately identified comparative feature forms from EAMENA. The diagrams are illustrative morphology, not original photographs, plans, or diagnostic training material. The 2023 broader conference presentation covers Paleolithic through Late Islamic research.
 
