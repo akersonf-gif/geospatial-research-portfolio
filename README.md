@@ -1,6 +1,8 @@
 # Geospatial Analysis Portfolio
 ### Fallon Akerson | Archaeology · GIS · Remote Sensing · Python
 
+[Explore the professional portfolio website](https://fallon-akerson-heritage-portfolio.tangyrhino65536.chatgpt.site)
+
 Ten selected public-data case studies, with additional studies archived below and one clearly separated synthetic training exercise connecting archaeological field experience to practical Earth observation, terrain analysis, heritage conservation and research communication.
 
 > **About the selected geospatial studies:** Independent, AI-assisted learning demonstrations, executed in Python and grounded in public scientific data. The Original University Research section documents separate, earlier academic work. They are not past employer deliverables, peer-reviewed research, or claims that Fallon performed these analyses during employment. No private employer records or precise archaeological site locations are included.
