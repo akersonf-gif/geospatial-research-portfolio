@@ -3,7 +3,19 @@
 
 Ten selected public-data case studies, with additional studies archived below and one clearly separated synthetic training exercise connecting archaeological field experience to practical Earth observation, terrain analysis, heritage conservation and research communication.
 
-> **About this portfolio:** Independent, AI-assisted learning demonstrations, executed in Python and grounded in public scientific data. They are not past employer deliverables, peer-reviewed research, or claims that Fallon performed these analyses during employment. No private employer records or precise archaeological site locations are included.
+> **About the selected geospatial studies:** Independent, AI-assisted learning demonstrations, executed in Python and grounded in public scientific data. The Original University Research section documents separate, earlier academic work. They are not past employer deliverables, peer-reviewed research, or claims that Fallon performed these analyses during employment. No private employer records or precise archaeological site locations are included.
+
+## Original University Research | University of Utah
+
+These original academic works (2018–2020) are distinct from the later AI-assisted studies below. [Read the academic research record](original-university-research/README.md) for methods, authorship and sources.
+
+- **2020 — What do different proxies across the Great Basin show?** Co-authored with Paul E. Allgaier Jr. Original April 27, 2020 Keynote poster comparing 60 years of daily temperature and precipitation across Salt Lake City, Elko, Reno and Winnemucca, using Kolmogorov–Smirnov tests.
+- **2019 — Bears Ears pottery distribution.** UROP research with Blake Vernon; a recovered original map fragment survives, but the complete poster has not been verified. Megadroughts research assistantship was separate.
+- **2019 — Great Basin paleoenvironment.** Original academic literature review.
+- **2018 — Meat Consumption on Rich Neck Plantation.** Single-author original academic study comparing archaeological and historical faunal assemblage evidence using logistic regression/GLM.
+- **2018 — A Preliminary Analysis of a Discrete Biface Manufacture and Lithic Reduction Locus.** Co-authored conference poster documented in the [Great Basin Anthropological Conference program](https://greatbasinanthropologicalassociation.org/wp-content/uploads/2018/10/GBAC_2018_FINAL_PROGRAM.pdf#page=33).
+
+The [University of Utah 2019 research profile](https://anthro.utah.edu/_resources/documents/department_newsletters/anthro_newsletter_2019.pdf#page=9) supplies further institutional context. Original private research files and sensitive locations are not republished, and no journal-publication status is claimed.
 
 ## Featured study | NEOM: The Line in Four Frames
 
