@@ -49,7 +49,7 @@ Inspired by Fallon's 2022 Phase III excavation with Statistical Research, Inc. T
 
 **Research question:** How did archaeological assessment and mitigation shape the Edwards Sanborn solar development?
 
-![Bissell Basin archaeology: regional USGS relief, land-use comparisons and published archaeological treatment counts](edwards-sanborn/Desert_Archives_Atlas.jpg)
+![Bissell Basin archaeology: regional USGS relief, land-use comparisons and published archaeological treatment counts](edwards-sanborn/Before_the_Panels.jpg)
 
 **What this shows:** The regional relief map shows the broad desert landscape. Bars compare 6,000 acres evaluated, 4,000 acres considered suitable for leasing and 2,519 acres actually included; the second plot distinguishes 253 reported archaeological sites from the 157 receiving data recovery. The 157 is not a count of destruction.
 
@@ -99,7 +99,7 @@ These independent, AI-assisted public-data studies relate to methods used in Fal
 
 - [**Animals Through Time**](alula-rock-art/README.md): 33 published motif categories, early/late proportions, and a documented four-count discrepancy. Includes an illustrated research poster using published rock art photographs. Source: [Guagnin et al. (2026), Table 1](https://doi.org/10.1111/aae.70015).
 - [**Dated Remains: Bronze Age Tomb Types**](arabian-tomb-chronology/README.md): 51 published determinations (40 Bronze Age); calibrated date intervals and screening flag audit. Includes an illustrated poster and separately credited comparative Khaybar tomb photographs. Comparative research, not the Nabataean excavation at Al-Bad'a.
-- [**Local Building Materials HIA — supplementary evidence audit**](alula-lithic-evidence/hia-audit/README.md): source-level Site 2 versus Site 3 summary, retaining discrepant counts rather than inventing a reconciliation.
+**Supplementary analysis for AlUla’s Paleolithic Toolmakers (not a separate case study):** [Local Building Materials HIA — evidence audit](alula-lithic-evidence/hia-audit/README.md): source-level Site 2 versus Site 3 summary, retaining discrepant counts rather than inventing a reconciliation.
 
 ## Regional landscape and terrain studies
 
@@ -131,12 +131,8 @@ Public Copernicus Sentinel-2 imagery of the Sanborn solar development near Mojav
 
 These standalone projects remain available, with their original analyses and citations. They are not part of the selected folio gallery.
 
-- [The Stone Signature](uttr-geochemistry/README.md): published lithic geochemistry.
 - [Beneath the Souq](alula-old-town/README.md): public pedestrian-route geometry and heritage monitoring context.
 - [Project SECURE](project-secure/README.md): public aggregate reporting and heritage mitigation audit.
-- [Western Nafud archaeological record quality](western-nafud-qa/README.md): 8,558 unique records from Oxford EAMENA's openly licensed dataset; no site coordinates republished.
-
-- [Recovering a Field Season](grass-valley-fieldwork-metadata/README.md): independent archival metadata exercise.
 
 ## Optional learning exercise | synthetic data only
 

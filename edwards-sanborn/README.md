@@ -3,9 +3,9 @@
 
 **Research question:** How did archaeological assessment and mitigation shape the Edwards Sanborn solar development?
 
-![Bissell Basin archaeology: regional USGS relief, land-use comparisons and published archaeological treatment counts](Desert_Archives_Atlas.jpg)
+![Bissell Basin archaeology: regional USGS relief, land-use comparisons and published archaeological treatment counts](Before_the_Panels.jpg)
 
-**What this shows:** The relief-shaded terrain panel shows broad desert topography with a legend for elevations before shading. Bar lengths compare 6,000 acres evaluated, 4,000 acres considered for leasing and 2,519 acres ultimately included; the second plot distinguishes the reported 253 sites from the 157 where archaeological data recovery took place. No archaeological site locations are plotted. Data recovery is not a count of sites destroyed. The earlier regional terrain figure remains available as `Bissell_Basin_Archaeology.jpg`.
+**What this shows:** The relief-shaded terrain panel shows broad desert topography with a legend for elevations before shading. Bar lengths compare 6,000 acres evaluated, 4,000 acres considered for leasing and 2,519 acres ultimately included; the second plot distinguishes the reported 253 sites from the 157 where archaeological data recovery took place. No archaeological site locations are plotted. Data recovery is not a count of sites destroyed. The earlier regional terrain figure remains available as `Bissell_Basin_Archaeology.jpg`; the original analysis figure remains available as `Desert_Archives_Atlas.jpg`.
 
 Independent public-data GIS and Python study inspired by Fallon's Phase III data recovery work for Statistical Research, Inc. at Edwards AFB (2022). This is not an original employer GIS project or a map of archaeological features. No site coordinates, project-level boundaries, excavation locations, or cultural resource predictions are shared.
 
