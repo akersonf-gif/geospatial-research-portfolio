@@ -1,11 +1,13 @@
-# AlUla Old Town | Time within earth mortar
+# Dating AlUla’s Mudbrick Architecture
 ### An archaeological science portfolio study · Fallon Akerson
 
-![Original chronological interval chart](outputs/mortar_chronology.jpg)
+![Illustrated AlUla mortar chronology poster: separate calibrated intervals for 11 organic samples across six building units, with photographs of Old Town and excavated masonry](figures/mudbrick-illustrated.jpg)
+
+[Original chronological interval chart](outputs/mortar_chronology.jpg).
 
 **What this shows:** Horizontal bands are separate published calibrated date intervals, not single construction dates. Gaps between bands indicate alternatives in the reported calibration.
 
-**Research question:** How does the choice of organic material influence interpretation of radiocarbon results collected in standing and excavated built-heritage contexts?
+**Research question:** How does the choice of charcoal or plant fiber affect the interpretation of published radiocarbon dates for AlUla’s historic buildings and excavated walls?
 
 This independent, AI-assisted Python study reuses numerical data from a peer-reviewed 2024 AlUla Old Town radiocarbon paper. It connects Fallon’s experience monitoring utility trenches in the streets of Old Town, including Incense Street, and the separate inclined retaining wall project, to archaeological evidence and scientific documentation. Fallon did not survey or restore the mudbrick buildings or collect the samples analysed here. This is not an employer deliverable or a claim of original laboratory research.
 
@@ -73,8 +75,16 @@ node test_viewer.js   # optional JS filter smoke test
 
 ## Sources and reuse
 
-1. Gilento, P., Pesce, G., Vernet, A., and Pesce, C. (2024). *Development of an Interdisciplinary Approach to the Radiocarbon Dating of Earth Mortars from Alula Old Town (Saudi Arabia). Integration of Building Archaeology, Mortar Analysis and Radiocarbon Dating.* Radiocarbon 66(3), 464–484. [DOI 10.1017/RDC.2024.59](https://doi.org/10.1017/RDC.2024.59); [published Table 3](https://static.cambridge.org/binary/version/id/urn:cambridge.org:id:binary:20241017031830103-0083:S0033822224000596:S0033822224000596_tab3.png?pub-status=live). Original article and source table licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The CSV is an adaptation and the figures are new graphics; no original figures are reproduced.
+1. Gilento, P., Pesce, G., Vernet, A., and Pesce, C. (2024). *Development of an Interdisciplinary Approach to the Radiocarbon Dating of Earth Mortars from Alula Old Town (Saudi Arabia). Integration of Building Archaeology, Mortar Analysis and Radiocarbon Dating.* Radiocarbon 66(3), 464–484. [DOI 10.1017/RDC.2024.59](https://doi.org/10.1017/RDC.2024.59); [published Table 3](https://static.cambridge.org/binary/version/id/urn:cambridge.org:id:binary:20241017031830103-0083:S0033822224000596:S0033822224000596_tab3.png?pub-status=live). Original article and source table licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The CSV and chart are adaptations. The illustrated poster incorporates permitted published photographic excerpts; see the credits below.
 2. Geokali (2020–2021). [High-density 3D Modelling of AlUla’s Old Town](https://www.geokali.com/en/alula/). Independent survey context, linked only. Geokali retains rights to their documentation.
 3. Ballesteros Carrion, R., Jones, M., Quartermaine, J., and Gayet, Y. *AlUla Old Town and Oasis: An Introduction to AlUla and the Old Town Survey and Conservation Project*, in Terra 2022 Proceedings, pp. 482–487. [DOI 10.2307/jj.32155379.69](https://doi.org/10.2307/jj.32155379.69). Background only.
+
+### Published photographic evidence
+
+The photographs are from the same 2024 Gilento, Pesce, Vernet & Pesce study as the numerical data. They illustrate the paper's original landscape and sampling contexts, not Fallon's own fieldwork. Cropped from the published PDF and resized; Figures 1 and 6 also incorporated into the new research poster. [Original publication and figure captions](https://doi.org/10.1017/RDC.2024.59), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+- [Old Town and oasis landscape (Fig. 1)](figures/mudbrick-old-town-study.jpg). Photo credit: Piero Gilento / Archaïos.
+- [Mortar sampling (Fig. 4)](figures/mudbrick-mortar-sampling.jpg). Photo credits: Piero Gilento and Giovanni Pesce (Northumbria University).
+- [Excavated masonry and sample contexts (Fig. 6)](figures/mudbrick-excavated-walls.jpg). Photo credit: Piero Gilento / Archaïos.
 
 All analyses and visualizations here are independent learning demonstrations. No private employer records or architectural survey data were used.

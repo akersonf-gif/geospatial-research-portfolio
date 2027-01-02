@@ -55,13 +55,17 @@ Inspired by Fallon's 2022 Phase III excavation with Statistical Research, Inc. T
 
 **Primary sources:** [DoD Cultural Resources Update, Summer 2023, pp. 2–3](https://www.fedcenter.gov/admin/itemattachment.cfm?attachmentid=1247#page=2), [SRI regional outreach StoryMap](https://storymaps.arcgis.com/stories/9d15b2b616f049e0b3eddcf96ee7d9e3), and [USGS 3DEP National Map](https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer).
 
-### Time Within Earth Mortar
+### Dating AlUla’s Mudbrick Architecture
 
 [Explore the independent case study](alula-mudbrick-chronology/README.md) · [Interactive chronology (download HTML)](alula-mudbrick-chronology/index.html)
 
 Using published laboratory radiocarbon data from 11 samples across six building units, this independent Python analysis compares 33 reported calendar intervals and paired charcoal/fiber results, with transparent source QA. No architectural fieldwork or original laboratory analysis is attributed to Fallon.
 
-![AlUla mortar chronology](alula-mudbrick-chronology/outputs/mortar_chronology.jpg)
+**Research question:** How does the choice of charcoal or plant fiber affect the interpretation of published radiocarbon dates for AlUla’s historic buildings and excavated walls?
+
+![Illustrated AlUla mortar chronology poster, showing 11 samples as separate calendar intervals and published photos of Old Town and excavated walls](alula-mudbrick-chronology/figures/mudbrick-illustrated.jpg)
+
+Source: [Gilento, Pesce, Vernet & Pesce (2024)](https://doi.org/10.1017/RDC.2024.59), Table 3 and Figures 1, 6. Photos: Piero Gilento / Archaïos, cropped and incorporated, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 **What this shows:** Horizontal bands are separate published calibrated date intervals, not single construction dates. Gaps between bands indicate alternatives in the reported calibration.
 
