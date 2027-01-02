@@ -1,6 +1,6 @@
 # The Stones Between Two Worlds
 ## NEOM's terrestrial archaeological evidence | SQL and Python
-![Evidence atlas with original stone-feature schematics](NEOM_Evidence_Atlas.jpg)
+![NEOM archaeological evidence graphic with original cairn and stone-circle schematics, published regional survey figures and separate EAMENA comparison](NEOM_Evidence_Atlas_Research.jpg)
 
 **Research question:** What does the published NEOM survey reveal about ancient stone-built features, and what can we establish about their types, distribution and significance?
 
@@ -10,7 +10,7 @@
 
 **Why it matters:** The scale of the land surveys demonstrates the importance of systematically recording archaeological evidence. Yet a public abstract cannot supply a site inventory. This project translates imperfect archaeological source material into structured, traceable data while retaining omissions, qualifiers, and independent source populations.
 
-[Download interactive evidence register](index.html) and open it locally in a browser. Filter by source, evidence type or keyword. [Download the atlas as a PDF](NEOM_Evidence_Atlas.pdf).
+[Download interactive evidence register](index.html) and open it locally in a browser. Filter by source, evidence type or keyword. [Download the original atlas as a PDF](NEOM_Evidence_Atlas.pdf). The updated research graphic above retains the source aggregates, interpretation limits and original schematic forms.
 
 ### Finding
 Crawford et al. (2025) report >2,000 sites across 5,948 km² and two land surveys in 2022–23. The abstract names cairns and stone circles as examples for their five models but provides no per-type counts. Jameson et al. (2025) interpret the terrestrial evidence in terms of regional mobility and exchange. No numerical allocation of the 2,000+ sites by type or period is published in these abstracts.
