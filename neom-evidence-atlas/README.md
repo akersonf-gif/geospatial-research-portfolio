@@ -2,6 +2,10 @@
 ## NEOM's terrestrial archaeological evidence | SQL and Python
 ![Evidence atlas with original stone-feature schematics](NEOM_Evidence_Atlas.jpg)
 
+**Research question:** What does the published NEOM survey reveal about ancient stone-built features, and what can we establish about their types, distribution and significance?
+
+**Reading the figure:** The three panels distinguish documented survey totals, schematic examples of cairns and stone circles, and the separate EAMENA remote-sensing study. The figures do not map archaeological sites; the NEOM conference abstracts do not provide counts by stone-feature type or period.
+
 **What this shows:** Verified program totals and examples named in the NEOM machine-learning abstract, plus separately identified comparative feature forms from EAMENA. The diagrams are illustrative morphology, not original photographs, plans, or diagnostic training material. The 2023 broader conference presentation covers Paleolithic through Late Islamic research.
 
 **Why it matters:** The scale of the land surveys demonstrates the importance of systematically recording archaeological evidence. Yet a public abstract cannot supply a site inventory. This project translates imperfect archaeological source material into structured, traceable data while retaining omissions, qualifiers, and independent source populations.
